@@ -1425,16 +1425,16 @@ export default function AdminDashboard() {
         // Media
         'https://example.com/product-image-compressed.jpg',
         'https://www.youtube.com/watch?v=sample123',
-        // Specifications (महत्वाचे गुणधर्म) - ALL FIELDS
+        // Specifications (ముఖ్యమైన లక్షణాలు) - ALL FIELDS
         'NPK 19:19:19, Zinc 2%',
-        '1 किलो (1 Kg)',
-        'फवारणी किंवा ड्रिप (Spray or Drip)',
-        '7-10 दिवसांत परिणाम (Results in 7-10 days)',
-        'ऊस, कापूस, सोयाबीन, भाजीपाला (Sugarcane, Cotton, Soybean, Vegetables)',
-        'पाण्यात विरघळणारे, जैविक (Water soluble, Organic)',
-        'थंड जागी साठवा, मुलांपासून दूर ठेवा (Store in cool place, keep away from children)',
-        // Special Offers (विशेष ऑफर) - ALL FIELDS
-        'खरेदी करा 10 युनिट्स (Buy 10 Units)',
+        '1 కిలో (1 Kg)',
+        'స్ప్రే లేదా డ్రిప్ (Spray or Drip)',
+        '7-10 రోజులలో ఫలితాలు (Results in 7-10 days)',
+        'చెరుకు, పత్తి, సోయాబీన్, కూరగాయలు (Sugarcane, Cotton, Soybean, Vegetables)',
+        'నీటిలో కరిగేది, సేంద్రీయ (Water soluble, Organic)',
+        'చల్లని ప్రదేశంలో నిల్వ చేయండి, పిల్లల నుండి దూరంగా ఉంచండి (Store in cool place, keep away from children)',
+        // Special Offers (ప్రత్యేక ఆఫర్) - ALL FIELDS
+        '10 యూనిట్లు కొనండి (Buy 10 Units)',
         '10',
         '110'
       ],
