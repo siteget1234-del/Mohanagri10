@@ -3047,7 +3047,7 @@ export default function AdminDashboard() {
                     {blogForm.attachedProducts?.length > 0 && (
                       <div className="mb-3 space-y-2">
                         <p className="text-sm font-semibold text-emerald-700">
-                          निवडलेली उत्पादने ({blogForm.attachedProducts?.length}):
+                          ఎంచుకున్న ఉత్పత్తులు ({blogForm.attachedProducts?.length}):
                         </p>
                         <div className="grid grid-cols-1 gap-2 max-h-60 overflow-y-auto">
                           {blogForm.attachedProducts?.map(productId => {
@@ -3098,7 +3098,7 @@ export default function AdminDashboard() {
                       data-testid="select-products-btn"
                     >
                       <Plus className="w-4 h-4" />
-                      <span>उत्पादने निवडा</span>
+                      <span>ఉత్పత్తులను ఎంచుకోండి</span>
                     </button>
                   </div>
                 )}
@@ -3109,7 +3109,7 @@ export default function AdminDashboard() {
                     <div className="bg-white rounded-xl shadow-2xl max-w-4xl w-full max-h-[80vh] overflow-hidden flex flex-col">
                       {/* Modal Header */}
                       <div className="flex items-center justify-between p-6 border-b">
-                        <h3 className="text-xl font-bold text-gray-800">उत्पादने निवडा</h3>
+                        <h3 className="text-xl font-bold text-gray-800">ఉత్పత్తులను ఎంచుకోండి</h3>
                         <button
                           onClick={() => setShowProductSelector(false)}
                           className="text-gray-400 hover:text-gray-600 transition"
@@ -3123,7 +3123,7 @@ export default function AdminDashboard() {
                         {shopData.products.length === 0 ? (
                           <div className="text-center py-12">
                             <Package className="w-16 h-16 text-gray-300 mx-auto mb-3" />
-                            <p className="text-gray-500">उत्पादने उपलब्ध नाहीत</p>
+                            <p className="text-gray-500">ఉత్పత్తులు అందుబాటులో లేవు</p>
                           </div>
                         ) : (
                           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
