@@ -2177,7 +2177,7 @@ export default function AdminDashboard() {
                   {productForm.specialOffer.offerName && productForm.specialOffer.quantity && productForm.specialOffer.offerPricePerUnit && (
                     <div className="mt-3 bg-white border border-red-300 rounded-lg p-2">
                       <p className="text-xs text-gray-700">
-                        <strong>Auto Description:</strong> {productForm.specialOffer.offerName} - {productForm.specialOffer.quantity} युनिट्स @ ₹{productForm.specialOffer.offerPricePerUnit}/युनिट (एकूण: ₹{productForm.specialOffer.quantity * productForm.specialOffer.offerPricePerUnit})
+                        <strong>Auto Description:</strong> {productForm.specialOffer.offerName} - {productForm.specialOffer.quantity} యూనిట్లు @ ₹{productForm.specialOffer.offerPricePerUnit}/యూనిట్ (మొత్తం: ₹{productForm.specialOffer.quantity * productForm.specialOffer.offerPricePerUnit})
                       </p>
                     </div>
                   )}
