@@ -2140,7 +2140,7 @@ export default function AdminDashboard() {
                           ...prev, 
                           specialOffer: { ...prev.specialOffer, offerName: e.target.value }
                         }))}
-                        placeholder="उदा: खरेदी करा 10"
+                        placeholder="ఉదా: 10 కొనండి"
                         className="w-full px-3 py-2 text-sm border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent"
                       />
                     </div>
