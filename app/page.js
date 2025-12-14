@@ -636,13 +636,13 @@ export default function Home() {
   const handleSaveAddress = () => {
     if (!addressForm.name.trim() || !addressForm.addressLine.trim() || 
         !addressForm.cityVillage.trim() || !addressForm.pincode.trim()) {
-      alert('कृपया सर्व फील्ड भरा!');
+      alert('దయచేసి అన్ని ఫీల్డ్‌లను పూరించండి!');
       return;
     }
     
     // Validate pincode (6 digits)
     if (!/^\d{6}$/.test(addressForm.pincode.trim())) {
-      alert('कृपया योग्य ६ अंकी पिनकोड भरा!');
+      alert('దయచేసి సరైన 6 అంకెల పిన్‌కోడ్‌ను నమోదు చేయండి!');
       return;
     }
     
