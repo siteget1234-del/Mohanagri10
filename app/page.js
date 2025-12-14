@@ -1061,13 +1061,13 @@ export default function Home() {
                     )}
                     {selectedProduct.specifications.additionalInfo && (
                       <tr>
-                        <td className="py-3 pr-4 font-semibold text-gray-700">अतिरिक्त माहिती</td>
+                        <td className="py-3 pr-4 font-semibold text-gray-700">అదనపు సమాచారం</td>
                         <td className="py-3 text-gray-600">{selectedProduct.specifications.additionalInfo}</td>
                       </tr>
                     )}
                     {selectedProduct.specifications.specialNotes && (
                       <tr>
-                        <td className="py-3 pr-4 font-semibold text-gray-700">विशेष टिप्पनी</td>
+                        <td className="py-3 pr-4 font-semibold text-gray-700">ప్రత్యేక గమనికలు</td>
                         <td className="py-3 text-gray-600">{selectedProduct.specifications.specialNotes}</td>
                       </tr>
                     )}
