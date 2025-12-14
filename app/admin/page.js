@@ -1347,7 +1347,7 @@ export default function AdminDashboard() {
           // Media
           product.image || '',
           product.videoUrl || '',
-          // Specifications (महत्वाचे गुणधर्म)
+          // Specifications (ముఖ్యమైన లక్షణాలు)
           product.specifications?.ingredients || '',
           product.specifications?.quantity || '',
           product.specifications?.usageMethod || '',
@@ -1355,7 +1355,7 @@ export default function AdminDashboard() {
           product.specifications?.applicableCrops || '',
           product.specifications?.additionalInfo || '',
           product.specifications?.specialNotes || '',
-          // Special Offers (विशेष ऑफर)
+          // Special Offers (ప్రత్యేక ఆఫర్)
           product.specialOffer?.offerName || '',
           product.specialOffer?.quantity || '',
           product.specialOffer?.offerPricePerUnit || ''
