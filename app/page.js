@@ -1142,7 +1142,7 @@ export default function Home() {
                   data-testid="back-to-home-btn"
                 >
                   <ChevronLeft className="w-5 h-5" />
-                  <span>मुख्यपृष्ठ</span>
+                  <span>హోమ్</span>
                 </button>
               </div>
               <div className="flex items-center space-x-2">
