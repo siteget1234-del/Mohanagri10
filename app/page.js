@@ -1869,7 +1869,7 @@ export default function Home() {
                         className="bg-gradient-to-r from-[#177B3B] to-[#01582E] hover:from-[#1a8e45] hover:to-[#016a37] text-white font-bold px-8 py-4 rounded-xl shadow-lg transition-all duration-300 transform hover:scale-105 active:scale-95 flex items-center space-x-2"
                         data-testid="view-all-general-blogs-btn"
                       >
-                        <span>सर्व माहिती पहा</span>
+                        <span>అన్ని సమాచారం చూడండి</span>
                         <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                         </svg>
