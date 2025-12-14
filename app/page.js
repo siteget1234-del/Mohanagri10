@@ -2478,7 +2478,7 @@ export default function Home() {
                 className="w-full bg-gradient-to-r from-[#177B3B] to-[#01582E] hover:from-[#1a8e45] hover:to-[#016a37] text-white font-bold py-3 rounded-lg transition shadow-md"
                 data-testid="save-address-btn"
               >
-                पत्ता सेव्ह करा
+                చిరునామా సేవ్ చేయండి
               </button>
             </div>
           </div>
