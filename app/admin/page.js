@@ -2081,7 +2081,7 @@ export default function AdminDashboard() {
                       type="number"
                       value={productForm.mrp}
                       onChange={(e) => setProductForm(prev => ({ ...prev, mrp: e.target.value }))}
-                      placeholder="₹ MRP (strikethrough साठी)"
+                      placeholder="₹ MRP (strikethrough కోసం)"
                       className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-emerald-500 focus:border-transparent"
                     />
                   </div>
@@ -2154,7 +2154,7 @@ export default function AdminDashboard() {
                         }))}
                         className="w-full px-3 py-2 text-sm border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent"
                       >
-                        <option value="">निवडा</option>
+                        <option value="">ఎంచుకోండి</option>
                         {Array.from({ length: 50 }, (_, i) => i + 1).map(num => (
                           <option key={num} value={num}>{num}</option>
                         ))}
@@ -2169,7 +2169,7 @@ export default function AdminDashboard() {
                           ...prev, 
                           specialOffer: { ...prev.specialOffer, offerPricePerUnit: e.target.value }
                         }))}
-                        placeholder="₹ प्रति युनिट"
+                        placeholder="₹ ప్రతి యూనిట్"
                         className="w-full px-3 py-2 text-sm border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent"
                       />
                     </div>
@@ -2241,7 +2241,7 @@ export default function AdminDashboard() {
                   <h3 className="text-lg font-bold text-gray-800 mb-3">ముఖ్యమైన లక్షణాలు (Specifications)</h3>
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                     <div>
-                      <label className="block text-sm font-semibold text-gray-700 mb-2">घटक (Ingredients)</label>
+                      <label className="block text-sm font-semibold text-gray-700 mb-2">పదార్థాలు (Ingredients)</label>
                       <input
                         type="text"
                         value={productForm.specifications.ingredients}
@@ -2320,14 +2320,14 @@ export default function AdminDashboard() {
                     </div>
                   </div>
                   <div className="mt-4">
-                    <label className="block text-sm font-semibold text-gray-700 mb-2">विशेष टिप्पनी (Special Notes)</label>
+                    <label className="block text-sm font-semibold text-gray-700 mb-2">ప్రత్యేక గమనికలు (Special Notes)</label>
                     <textarea
                       value={productForm.specifications.specialNotes}
                       onChange={(e) => setProductForm(prev => ({ 
                         ...prev, 
                         specifications: { ...prev.specifications, specialNotes: e.target.value }
                       }))}
-                      placeholder="विशेष सूचना किंवा टिप्पणी"
+                      placeholder="ప్రత్యేక సూచన లేదా గమనిక"
                       rows={2}
                       className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-emerald-500 focus:border-transparent"
                     />
@@ -3011,7 +3011,7 @@ export default function AdminDashboard() {
                 {/* Crop Selection Dropdown */}
                 <div>
                   <label className="block text-sm font-semibold text-gray-700 mb-2">
-                    पीक निवड (Crop Selection)
+                    పంట ఎంపిక (Crop Selection)
                   </label>
                   <select
                     value={blogForm.selectedCrop}
@@ -3184,7 +3184,7 @@ export default function AdminDashboard() {
                             className="bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-2 px-6 rounded-lg transition"
                             data-testid="done-selecting-btn"
                           >
-                            पूर्ण (Done)
+                            పూర్తి (Done)
                           </button>
                         </div>
                       </div>
