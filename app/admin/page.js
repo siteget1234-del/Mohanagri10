@@ -2111,7 +2111,7 @@ export default function AdminDashboard() {
                 </div>
                 <div className="grid grid-cols-1 gap-4">
                   <div>
-                    <label className="block text-sm font-semibold text-gray-700 mb-2">Product Quantity (स्टॉक प्रमाण) *</label>
+                    <label className="block text-sm font-semibold text-gray-700 mb-2">Product Quantity (స్టాక్ పరిమాణం) *</label>
                     <input
                       type="number"
                       value={productForm.stockQuantity}
