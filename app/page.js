@@ -1101,7 +1101,7 @@ export default function Home() {
               className="w-full bg-gradient-to-r from-[#177B3B] to-[#01582E] hover:from-[#1a8e45] hover:to-[#016a37] text-white font-bold py-4 rounded-xl transition-all duration-200 shadow-xl hover:shadow-2xl transform hover:scale-[1.02] active:scale-[0.98] flex items-center justify-center space-x-2"
               data-testid="detail-buy-now-btn"
             >
-              <span className="text-lg">खरेदी करा</span>
+              <span className="text-lg">కొనండి</span>
               <span className="text-xl">→</span>
             </button>
           </div>
