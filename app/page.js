@@ -2523,7 +2523,7 @@ export default function Home() {
                     data-testid="sidebar-admin-dashboard"
                   >
                     <Settings className="w-5 h-5 text-emerald-600" />
-                    <span className="font-medium">अ‍ॅडमिन डॅशबोर्ड</span>
+                    <span className="font-medium">అడ్మిన్ డాష్‌బోర్డ్</span>
                   </button>
                   <button
                     onClick={() => {
@@ -2534,7 +2534,7 @@ export default function Home() {
                     data-testid="sidebar-signout"
                   >
                     <LogOut className="w-5 h-5" />
-                    <span className="font-medium">साइन आउट</span>
+                    <span className="font-medium">సైన్ అవుట్</span>
                   </button>
                 </>
               ) : (
