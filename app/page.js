@@ -1431,7 +1431,7 @@ export default function Home() {
                   <ChevronLeft className="w-6 h-6 text-gray-700" />
                 </button>
                 <h2 className="text-2xl font-bold text-gray-800">
-                  शोध परिणाम ({searchResults.length})
+                  శోధన ఫలితాలు ({searchResults.length})
                 </h2>
               </div>
             ) : (
