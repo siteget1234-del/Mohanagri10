@@ -46,7 +46,7 @@ export default function BlogDetailView({ blog, cropName, back, shopData, addToCa
     : '';
   
   // Determine header title
-  const headerTitle = cropName || 'कृषी माहिती';
+  const headerTitle = cropName || 'వ్యవసాయ సమాచారం';
 
   return (
     <div className="min-h-screen bg-gray-50 flex flex-col">
