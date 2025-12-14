@@ -2113,7 +2113,7 @@ export default function Home() {
             
             <div className="border-t border-white/20 mt-6 pt-6">
               <div className="flex items-center justify-center">
-                <p className="text-white/80">© 2025 {shopData?.shop_name || 'Shop Name'}. सर्व हक्क राखीव.</p>
+                <p className="text-white/80">© 2025 {shopData?.shop_name || 'Shop Name'}. అన్ని హక్కులు రిజర్వ్ చేయబడ్డాయి.</p>
               </div>
             </div>
           </div>
