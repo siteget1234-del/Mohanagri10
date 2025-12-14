@@ -138,11 +138,11 @@ export default function AboutUs() {
                       <div className="w-12 h-12 bg-emerald-600 rounded-full flex items-center justify-center mr-3">
                         <Leaf className="w-6 h-6 text-white" />
                       </div>
-                      <h3 className="text-xl font-bold text-gray-800">बियाणे</h3>
+                      <h3 className="text-xl font-bold text-gray-800">విత్తనాలు</h3>
                     </div>
                     <p className="text-gray-700">
-                      प्रमाणित आणि उच्च उत्पादन देणारे विविध प्रकारचे शेतकी बियाणे - भाजीपाला बियाणे, 
-                      धान्य पिके, तेलबिया पिके इ.
+                      ధృవీకరించబడిన మరియు అధిక దిగుబడి ఇచ్చే వివిధ రకాల వ్యవసాయ విత్తనాలు - కూరగాయల విత్తనాలు, 
+                      ధాన్యం పంటలు, నూనె విత్తనాలు మొదలైనవి.
                     </p>
                   </div>
 
@@ -152,11 +152,11 @@ export default function AboutUs() {
                       <div className="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center mr-3">
                         <Leaf className="w-6 h-6 text-white" />
                       </div>
-                      <h3 className="text-xl font-bold text-gray-800">पोषण</h3>
+                      <h3 className="text-xl font-bold text-gray-800">పోషణ</h3>
                     </div>
                     <p className="text-gray-700">
-                      पिकांच्या पोषणासाठी आवश्यक खते, सूक्ष्म पोषक द्रव्ये, जैविक खते 
-                      आणि मिट्टी सुधारक उत्पादने.
+                      పంటల పోషణకు అవసరమైన ఎరువులు, సూక్ష్మ పోషకాలు, సేంద్రీయ ఎరువులు 
+                      మరియు నేల మెరుగుపరిచే ఉత్పత్తులు.
                     </p>
                   </div>
 
@@ -166,11 +166,11 @@ export default function AboutUs() {
                       <div className="w-12 h-12 bg-red-600 rounded-full flex items-center justify-center mr-3">
                         <Award className="w-6 h-6 text-white" />
                       </div>
-                      <h3 className="text-xl font-bold text-gray-800">संरक्षण</h3>
+                      <h3 className="text-xl font-bold text-gray-800">రక్షణ</h3>
                     </div>
                     <p className="text-gray-700">
-                      कीटक, रोग आणि तण नियंत्रणासाठी प्रभावी कीटकनाशके, बुरशीनाशके 
-                      आणि तणनाशके.
+                      పురుగులు, వ్యాధులు మరియు కలుపు నియంత్రణ కోసం ప్రభావవంతమైన పురుగుమందులు, శిలీంద్ర నాశకాలు 
+                      మరియు కలుపు నాశకాలు.
                     </p>
                   </div>
 
@@ -180,11 +180,11 @@ export default function AboutUs() {
                       <div className="w-12 h-12 bg-orange-600 rounded-full flex items-center justify-center mr-3">
                         <Truck className="w-6 h-6 text-white" />
                       </div>
-                      <h3 className="text-xl font-bold text-gray-800">हार्डवेअर</h3>
+                      <h3 className="text-xl font-bold text-gray-800">హార్డ్‌వేర్</h3>
                     </div>
                     <p className="text-gray-700">
-                      फवारणी यंत्रे, सिंचन साधने, शेती साधने आणि इतर आवश्यक 
-                      हार्डवेअर उपकरणे.
+                      స్ప్రే యంత్రాలు, నీటి సరఫరా సాధనాలు, వ్యవసాయ సాధనాలు మరియు ఇతర అవసరమైన 
+                      హార్డ్‌వేర్ పరికరాలు.
                     </p>
                   </div>
                 </div>
