@@ -2395,13 +2395,13 @@ export default function Home() {
               {/* Name */}
               <div>
                 <label className="block text-sm font-bold text-gray-700 mb-2">
-                  नाव <span className="text-red-500">*</span>
+                  పేరు <span className="text-red-500">*</span>
                 </label>
                 <input
                   type="text"
                   value={addressForm.name}
                   onChange={(e) => setAddressForm({ ...addressForm, name: e.target.value })}
-                  placeholder="आपले पूर्ण नाव"
+                  placeholder="మీ పూర్తి పేరు"
                   className="w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:border-[#177B3B] focus:outline-none transition"
                   data-testid="address-name-input"
                 />
@@ -2410,13 +2410,13 @@ export default function Home() {
               {/* Address Line (Nearby, Landmark, Road) */}
               <div>
                 <label className="block text-sm font-bold text-gray-700 mb-2">
-                  पत्ता/लँडमार्क <span className="text-red-500">*</span>
+                  చిరునామా/ల్యాండ్‌మార్క్ <span className="text-red-500">*</span>
                 </label>
                 <input
                   type="text"
                   value={addressForm.addressLine}
                   onChange={(e) => setAddressForm({ ...addressForm, addressLine: e.target.value })}
-                  placeholder="जवळ, लँडमार्क, रस्ता (उदा: Near To Shetakri Chowk, बस्ती)"
+                  placeholder="సమీపంలో, ల్యాండ్‌మార్క్, రోడ్ (ఉదా: Near To Shetakri Chowk, బస్తీ)"
                   className="w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:border-[#177B3B] focus:outline-none transition"
                   data-testid="address-line-input"
                 />
@@ -2425,13 +2425,13 @@ export default function Home() {
               {/* City/Village */}
               <div>
                 <label className="block text-sm font-bold text-gray-700 mb-2">
-                  गाव/शहर <span className="text-red-500">*</span>
+                  గ్రామం/నగరం <span className="text-red-500">*</span>
                 </label>
                 <input
                   type="text"
                   value={addressForm.cityVillage}
                   onChange={(e) => setAddressForm({ ...addressForm, cityVillage: e.target.value })}
-                  placeholder="गाव किंवा शहराचे नाव (उदा: Savargaon, जुनर)"
+                  placeholder="గ్రామం లేదా నగరం పేరు (ఉదా: Savargaon, జునర్)"
                   className="w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:border-[#177B3B] focus:outline-none transition"
                   data-testid="address-city-input"
                 />
