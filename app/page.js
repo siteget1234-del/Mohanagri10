@@ -856,8 +856,8 @@ export default function Home() {
               <div className="bg-gradient-to-r from-green-50 to-emerald-50 border border-green-200 rounded-lg p-3 flex items-center space-x-2">
                 <span className="text-2xl">💰</span>
                 <div className="flex-1">
-                  <p className="text-sm font-bold text-green-700">MH_{discountPercent}% OFF</p>
-                  <p className="text-xs text-green-600">उत्पादन सूट • सर्व ग्राहकांसाठी लागू आहे</p>
+                  <p className="text-sm font-bold text-green-700">MH_{discountPercent}% తగ్గింపు</p>
+                  <p className="text-xs text-green-600">ఉత్పత్తి తగ్గింపు • అన్ని కస్టమర్‌లకు వర్తిస్తుంది</p>
                 </div>
               </div>
             )}
@@ -867,7 +867,7 @@ export default function Home() {
                 <span className="text-2xl">🎁</span>
                 <div className="flex-1">
                   <p className="text-sm font-bold text-red-700">{selectedProduct.offer}</p>
-                  <p className="text-xs text-red-600">विशेष ऑफर किमान ऑर्डर खालील किंवा आर्डरची आर्डर</p>
+                  <p className="text-xs text-red-600">ప్రత్యేక ఆఫర్ కనీస ఆర్డర్ కంటే తక్కువ లేదా ఎక్కువ</p>
                 </div>
               </div>
             )}
