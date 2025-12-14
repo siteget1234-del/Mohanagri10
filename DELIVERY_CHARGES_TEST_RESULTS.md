@@ -145,14 +145,14 @@ const cartItemCount = cart.reduce((sum, item) => sum + item.quantity, 0);
 <div className="space-y-2">
   {/* Product Subtotal */}
   <div className="flex items-center justify-between text-gray-700">
-    <span className="font-semibold">मुल्य:</span>
+    <span className="font-semibold">విలువ:</span>
     <span className="font-bold">₹{Math.round(cartTotals.subtotal)}</span>
   </div>
   
   {/* Discount (if applicable) */}
   {cartTotals.discount > 0 && (
     <div className="flex items-center justify-between text-emerald-700">
-      <span className="font-semibold">डिस्काउंट:</span>
+      <span className="font-semibold">తగ్గింపు:</span>
       <span className="font-bold">- ₹{Math.round(cartTotals.discount)}</span>
     </div>
   )}
@@ -161,7 +161,7 @@ const cartItemCount = cart.reduce((sum, item) => sum + item.quantity, 0);
   
   {/* Product Total */}
   <div className="flex items-center justify-between text-gray-700">
-    <span className="font-semibold">उत्पादने एकूण:</span>
+    <span className="font-semibold">ఉత్పత్తుల మొత్తం:</span>
     <span className="font-bold">₹{Math.round(cartTotals.total)}</span>
   </div>
   
@@ -169,13 +169,13 @@ const cartItemCount = cart.reduce((sum, item) => sum + item.quantity, 0);
   <div className="flex items-center justify-between text-gray-700">
     <div className="flex items-center space-x-1">
       <span className="text-base">📦</span>
-      <span className="font-semibold">डिलिव्हरी शुल्क</span>
+      <span className="font-semibold">డెలివరీ ఛార్జీలు</span>
       <span className="text-xs text-gray-500">
         ({(cartWeight / 1000).toFixed(2)}kg)
       </span>
     </div>
     <span className="font-bold">
-      {deliveryCharge > 0 ? `₹${deliveryCharge}` : 'विनामूल्य'}
+      {deliveryCharge > 0 ? `₹${deliveryCharge}` : 'ఉచితం'}
     </span>
   </div>
   
@@ -183,7 +183,7 @@ const cartItemCount = cart.reduce((sum, item) => sum + item.quantity, 0);
   
   {/* Final Total */}
   <div className="flex items-center justify-between text-xl">
-    <span className="font-bold text-gray-800">एकूण देय रक्कम:</span>
+    <span className="font-bold text-gray-800">చెల్లించవలసిన మొత్తం:</span>
     <span className="font-bold text-emerald-700">
       ₹{Math.round(totalAmount)}
     </span>
