@@ -97,13 +97,13 @@ export default function AboutUs() {
           <div className="bg-white rounded-2xl shadow-xl overflow-hidden mb-8">
             <div className="bg-gradient-to-r from-[#177B3B] to-[#01582E] text-white p-8 text-center">
               <h1 className="text-3xl md:text-4xl font-bold mb-3">
-                मोहन ॲग्री बिज़नेस सेंटर
+                మోహన్ అగ్రి బిజినెస్ సెంటర్
               </h1>
               <p className="text-xl md:text-2xl text-white/90 mb-2">
-                पुंगनूर – तिरुपति रोड, चोडेपल्ले
+                పుంగనూర్ – తిరుపతి రోడ్, చోడేపల్లె
               </p>
               <p className="text-lg text-white/80">
-                जि. चित्तूर, आंध्र प्रदेश – 517257
+                జి. చిత్తూర్, ఆంధ్ర ప్రదేశ్ – 517257
               </p>
             </div>
 
