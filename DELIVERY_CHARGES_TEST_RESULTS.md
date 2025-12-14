@@ -194,9 +194,9 @@ const cartItemCount = cart.reduce((sum, item) => sum + item.quantity, 0);
 **UI Elements Verified:**
 - ✅ Package emoji (📦) for visual indication
 - ✅ Weight display in kg with 2 decimals
-- ✅ Conditional display: Shows ₹ amount or "विनामूल्य"
+- ✅ Conditional display: Shows ₹ amount or "ఉచితం"
 - ✅ Clear separation between product total and final total
-- ✅ All text in Marathi
+- ✅ All text in Telugu
 
 ---
 
