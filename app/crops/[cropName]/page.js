@@ -466,7 +466,7 @@ export default function CropPage() {
                                     }}
                                     className="bg-gradient-to-r from-emerald-700 via-emerald-600 to-teal-600 hover:from-emerald-800 hover:via-emerald-700 hover:to-teal-700 text-white font-bold p-2 rounded-lg transition-all duration-200 shadow-lg hover:shadow-xl transform hover:scale-105 active:scale-95 flex items-center justify-center"
                                     data-testid="add-to-cart-btn"
-                                    title="कार्टमध्ये जोडा"
+                                    title="కార్ట్‌కు జోడించండి"
                                   >
                                     <ShoppingCart className="w-5 h-5" />
                                   </button>
