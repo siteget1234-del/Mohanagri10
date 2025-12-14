@@ -244,7 +244,7 @@ export default function BlogDetailView({ blog, cropName, back, shopData, addToCa
                           className="flex-1 bg-gradient-to-r from-[#177B3B] to-[#01582E] hover:from-[#1a8e45] hover:to-[#016a37] text-white font-bold py-2 rounded-lg transition-all duration-200 shadow-lg hover:shadow-xl transform hover:scale-105 active:scale-95 text-sm"
                           data-testid="buy-now-btn"
                         >
-                          खरेदी करा
+                          కొనండి
                         </button>
                         <button
                           onClick={(e) => {
@@ -253,7 +253,7 @@ export default function BlogDetailView({ blog, cropName, back, shopData, addToCa
                           }}
                           className="bg-gradient-to-r from-[#177B3B] to-[#01582E] hover:from-[#1a8e45] hover:to-[#016a37] text-white font-bold p-2 rounded-lg transition-all duration-200 shadow-lg hover:shadow-xl transform hover:scale-105 active:scale-95 flex items-center justify-center"
                           data-testid="add-to-cart-btn"
-                          title="कार्टमध्ये जोडा"
+                          title="కార్ట్‌లో జోడించండి"
                         >
                           <ShoppingCart className="w-5 h-5" />
                         </button>
