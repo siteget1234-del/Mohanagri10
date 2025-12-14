@@ -1583,8 +1583,8 @@ export default function Home() {
       {!showSearch && !selectedCategory && blogs.length > 0 && (
         <section className="container mx-auto px-4 py-12">
           <div className="text-center mb-8">
-            <h2 className="text-3xl font-bold text-gray-800 mb-2">कृषी माहिती</h2>
-            <p className="text-gray-600">शेती संबंधित माहिती, तंत्रज्ञान, सल्ले</p>
+            <h2 className="text-3xl font-bold text-gray-800 mb-2">వ్యవసాయ సమాచారం</h2>
+            <p className="text-gray-600">వ్యవసాయ సంబంధిత సమాచారం, సాంకేతికత, సలహాలు</p>
           </div>
 
           {/* Horizontal Crop Selector */}
