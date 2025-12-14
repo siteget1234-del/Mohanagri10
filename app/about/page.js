@@ -128,7 +128,7 @@ export default function AboutUs() {
               <div className="mb-8">
                 <h2 className="text-2xl font-bold text-gray-800 mb-6 flex items-center">
                   <ShoppingCart className="w-7 h-7 text-[#177B3B] mr-2" />
-                  आमच्या सेवा आणि उत्पादने
+                  మా సేవలు మరియు ఉత్పత్తులు
                 </h2>
                 
                 <div className="grid md:grid-cols-2 gap-4">
