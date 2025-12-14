@@ -2306,7 +2306,7 @@ export default function AdminDashboard() {
                       />
                     </div>
                     <div>
-                      <label className="block text-sm font-semibold text-gray-700 mb-2">अतिरिक्त माहिती (Additional Info)</label>
+                      <label className="block text-sm font-semibold text-gray-700 mb-2">అదనపు సమాచారం (Additional Info)</label>
                       <input
                         type="text"
                         value={productForm.specifications.additionalInfo}
@@ -2314,7 +2314,7 @@ export default function AdminDashboard() {
                           ...prev, 
                           specifications: { ...prev.specifications, additionalInfo: e.target.value }
                         }))}
-                        placeholder="कोणतीही अतिरिक्त माहिती"
+                        placeholder="ఏదైనా అదనపు సమాచారం"
                         className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-emerald-500 focus:border-transparent"
                       />
                     </div>
