@@ -1080,7 +1080,7 @@ export default function Home() {
           {/* Description Section */}
           {selectedProduct.description && (
             <div className="bg-white rounded-xl shadow-md p-4">
-              <h3 className="font-bold text-gray-800 mb-2 text-sm">विस्तृत वर्णन</h3>
+              <h3 className="font-bold text-gray-800 mb-2 text-sm">వివరణ</h3>
               <p className="text-gray-600 leading-relaxed text-sm">{selectedProduct.description}</p>
             </div>
           )}
