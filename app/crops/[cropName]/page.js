@@ -354,14 +354,14 @@ export default function CropPage() {
                       <div className="flex items-center justify-between mb-4">
                         <h3 className="text-xl font-bold text-gray-800 flex items-center space-x-2">
                           <Package className="w-6 h-6 text-emerald-600" />
-                          <span>संबंधित उत्पादने</span>
+                          <span>సంబంధిత ఉత్పత్తులు</span>
                         </h3>
                         {attachedProducts.length > 1 && (
                           <button
                             onClick={() => {
                               const count = addAllToCart(attachedProducts);
                               if (count > 0) {
-                                alert(`${count} उत्पादने कार्टमध्ये जोडली!`);
+                                alert(`${count} ఉత్పత్తులు కార్ట్‌కు జోడించబడ్డాయి!`);
                               }
                             }}
                             className="bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-700 hover:to-teal-700 text-white font-bold px-6 py-3 rounded-lg shadow-lg transition-all duration-300 flex items-center space-x-2 transform hover:scale-105"
