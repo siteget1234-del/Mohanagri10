@@ -51,17 +51,17 @@ export default function AboutUs() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "LocalBusiness",
-            "name": "श्री ॲग्रो कृषी सेवा केंद्र",
+            "name": "मोहन ॲग्री बिज़नेस सेंटर",
             "description": "कृषी उत्पादने, बियाणे, खते, संरक्षण साधने आणि हार्डवेअर उपलब्ध",
             "address": {
               "@type": "PostalAddress",
-              "streetAddress": "मराठी शाळेजवळ, बँक ऑफ बडोदा समोर सायगाव (बगळी)",
-              "addressLocality": "चाळीसगांव",
-              "addressRegion": "महाराष्ट्र",
-              "postalCode": "425102",
+              "streetAddress": "पुंगनूर – तिरुपति रोड, चोडेपल्ले",
+              "addressLocality": "चित्तूर",
+              "addressRegion": "आंध्र प्रदेश",
+              "postalCode": "517257",
               "addressCountry": "IN"
             },
-            "telephone": shopData?.shop_number ? `+91${shopData.shop_number}` : "+919850703747",
+            "telephone": shopData?.shop_number ? `+91${shopData.shop_number}` : "+919440559244",
             "openingHours": ["Mo-Sa 09:00-19:00", "Su 09:00-13:00"],
             "priceRange": "₹₹",
             "url": typeof window !== 'undefined' ? window.location.origin : "",
