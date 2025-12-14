@@ -59,7 +59,7 @@ export default function BlogDetailView({ blog, cropName, back, shopData, addToCa
             data-testid="back-from-blog-btn"
           >
             <ChevronLeft className="w-5 h-5" />
-            <span>परत</span>
+            <span>వెనకకు</span>
           </button>
           <h1 className="text-xl font-bold" data-testid="blog-view-title">
             {headerTitle}
