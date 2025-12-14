@@ -1549,7 +1549,7 @@ export default function Home() {
                         className="flex-1 bg-gradient-to-r from-[#177B3B] to-[#01582E] hover:from-[#1a8e45] hover:to-[#016a37] text-white font-bold py-2 rounded-lg transition-all duration-200 shadow-lg hover:shadow-xl transform hover:scale-105 active:scale-95 text-sm"
                         data-testid="buy-now-btn"
                       >
-                        खरेदी करा
+                        కొనండి
                       </button>
                       <button
                         onClick={(e) => {
