@@ -432,14 +432,14 @@ export default function CropPage() {
                                   <div className="offer-pill-shimmer bg-gradient-to-r from-green-50 to-emerald-50 border border-emerald-300 rounded-lg px-1.5 py-0.5 flex items-center space-x-1">
                                     <span className="text-xs">💰</span>
                                     <p className="text-[10px] font-bold text-emerald-800" data-testid="product-offer-price">
-                                      ऑफर: ₹{product.specialOffer.offerPricePerUnit}/ प्रति नग
+                                      ఆఫర్: ₹{product.specialOffer.offerPricePerUnit}/ ప్రతి యూనిట్
                                     </p>
                                   </div>
                                 ) : discountPercent ? (
                                   <div className="offer-pill-shimmer bg-gradient-to-r from-green-50 to-emerald-50 border border-emerald-300 rounded-lg px-1.5 py-0.5 flex items-center space-x-1">
                                     <span className="text-xs">💰</span>
                                     <p className="text-[10px] font-bold text-emerald-800" data-testid="product-discount">
-                                      खास {discountPercent}% सूट
+                                      ప్రత్యేక {discountPercent}% తగ్గింపు
                                     </p>
                                   </div>
                                 ) : null}
@@ -451,13 +451,13 @@ export default function CropPage() {
                                       e.stopPropagation();
                                       const success = addToCart(product);
                                       if (success) {
-                                        alert('उत्पादन कार्टमध्ये जोडले!');
+                                        alert('ఉత్పత్తి కార్ట్‌కు జోడించబడింది!');
                                       }
                                     }}
                                     className="flex-1 bg-gradient-to-r from-emerald-700 via-emerald-600 to-teal-600 hover:from-emerald-800 hover:via-emerald-700 hover:to-teal-700 text-white font-bold py-2 rounded-lg transition-all duration-200 shadow-lg hover:shadow-xl transform hover:scale-105 active:scale-95 text-sm"
                                     data-testid="buy-now-btn"
                                   >
-                                    खरेदी करा
+                                    కొనండి
                                   </button>
                                   <button
                                     onClick={(e) => {
