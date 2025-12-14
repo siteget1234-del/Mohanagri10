@@ -3516,7 +3516,7 @@ export default function AdminDashboard() {
                   <span>Download Sample CSV Template</span>
                 </button>
                 <p className="text-xs text-gray-600 mt-2 font-medium">
-                  ✅ Contains 2 example products with <strong>ALL fields</strong> populated: name, price, category, specifications (महत्वाचे गुणधर्म), special offers (विशेष ऑफर), and more
+                  ✅ Contains 2 example products with <strong>ALL fields</strong> populated: name, price, category, specifications (ముఖ్యమైన లక్షణాలు), special offers (ప్రత్యేక ఆఫర్), and more
                 </p>
               </div>
 
