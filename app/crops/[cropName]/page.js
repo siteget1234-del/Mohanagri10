@@ -293,7 +293,7 @@ export default function CropPage() {
                 {cropName}
               </h1>
               <p className="text-gray-600 text-lg">
-                {blogs.length > 0 ? `${blogs.length} पोस्ट उपलब्ध` : 'अद्याप पोस्ट उपलब्ध नाहीत'}
+                {blogs.length > 0 ? `${blogs.length} పోస్ట్‌లు అందుబాటులో` : 'ఇంకా పోస్ట్‌లు అందుబాటులో లేవు'}
               </p>
             </div>
           </div>
@@ -305,8 +305,8 @@ export default function CropPage() {
         {blogs.length === 0 ? (
           <div className="text-center py-12">
             <div className="text-6xl mb-4">🌾</div>
-            <p className="text-gray-500 text-lg mb-2">या पिकासाठी अद्याप पोस्ट उपलब्ध नाहीत</p>
-            <p className="text-gray-400 text-sm">लवकरच आम्ही या पिकासाठी माहिती जोडू</p>
+            <p className="text-gray-500 text-lg mb-2">ఈ పంట కోసం ఇంకా పోస్ట్‌లు అందుబాటులో లేవు</p>
+            <p className="text-gray-400 text-sm">త్వరలో మేము ఈ పంట గురించి సమాచారం జోడిస్తాము</p>
           </div>
         ) : (
           <div className="space-y-8">
