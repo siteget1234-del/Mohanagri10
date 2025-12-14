@@ -1700,7 +1700,7 @@ export default function Home() {
                       </svg>
                     </div>
                     <span className="text-sm font-semibold text-center whitespace-nowrap text-gray-700">
-                      सर्व पीके
+                      అన్ని పంటలు
                     </span>
                   </button>
                 ];
