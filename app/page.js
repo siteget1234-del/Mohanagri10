@@ -2381,7 +2381,7 @@ export default function Home() {
           <div className="relative bg-white rounded-2xl shadow-2xl w-full max-w-md overflow-hidden">
             {/* Dialog Header */}
             <div className="bg-gradient-to-r from-[#177B3B] to-[#01582E] text-white p-5 flex items-center justify-between">
-              <h2 className="text-xl font-bold">डिलिव्हरी पत्ता जोडा</h2>
+              <h2 className="text-xl font-bold">డెలివరీ చిరునామాను జోడించండి</h2>
               <button 
                 onClick={() => setShowAddressDialog(false)} 
                 className="hover:bg-[#177B3B]/80 p-2 rounded-full transition"
