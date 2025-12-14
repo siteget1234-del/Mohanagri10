@@ -24,7 +24,7 @@ export default function SEO({
       <title>{title}</title>
       <meta name="description" content={description} />
       <meta name="keywords" content={keywords} />
-      {noindex && <meta name=\"robots\" content=\"noindex, nofollow\" />}
+      {noindex && <meta name="robots" content=\"noindex, nofollow\" />}
       
       {/* Canonical URL */}
       <link rel=\"canonical\" href={fullCanonicalUrl} />
