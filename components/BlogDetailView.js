@@ -220,7 +220,7 @@ export default function BlogDetailView({ blog, cropName, back, shopData, addToCa
                         <div className="offer-pill-shimmer bg-gradient-to-r from-[#177B3B]/10 to-[#01582E]/10 border border-[#177B3B]/40 rounded-lg px-1.5 py-0.5 flex items-center space-x-1">
                           <span className="text-xs">💰</span>
                           <p className="text-[10px] font-bold text-[#177B3B]" data-testid="product-offer-price">
-                            ऑफर: ₹{product.specialOffer.offerPricePerUnit}/ प्रति नग
+                            ఆఫర్: ₹{product.specialOffer.offerPricePerUnit}/ ఒక్కొక్కటి
                           </p>
                         </div>
                       ) : discountPercent ? (
