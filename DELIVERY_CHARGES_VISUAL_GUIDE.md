@@ -219,7 +219,7 @@ Price: deliveryCharge > 0 ? "₹" + deliveryCharge : "ఉచితం"
 - ✓ Admin can configure flexible weight slabs
 - ✓ Handles edge cases (no slabs, overweight, etc.)
 - ✓ Real-time updates when cart changes
-- ✓ All text in Marathi for local users
+- ✓ All text in Telugu for local users
 
 ---
 
