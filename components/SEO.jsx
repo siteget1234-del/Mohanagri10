@@ -35,8 +35,8 @@ export default function SEO({
       <meta property="og:title" content={title} />
       <meta property="og:description" content={description} />
       <meta property="og:image" content={`${baseUrl}${ogImage}`} />
-      <meta property="og:site_name" content="मोहन ॲग्री बिज़नेस सेंटर" />
-      <meta property="og:locale" content="mr_IN" />
+      <meta property="og:site_name" content="మోహన్ అగ్రి బిజినెస్ సెంటర్" />
+      <meta property="og:locale" content="te_IN" />
       
       {/* Twitter */}
       <meta property="twitter:card" content="summary_large_image" />
