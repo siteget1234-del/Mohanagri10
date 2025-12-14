@@ -50,7 +50,7 @@ export default function SEO({
       <meta name="mobile-web-app-capable" content="yes" />
       <meta name="apple-mobile-web-app-capable" content="yes" />
       <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-      <meta name="apple-mobile-web-app-title" content="मोहन ॲग्री बिज़नेस" />
+      <meta name="apple-mobile-web-app-title" content="మోహన్ అగ్రి బిజినెస్" />
       
       {/* Performance hints */}
       <link rel="dns-prefetch" href="https://qdxsvknytevymbuvnpct.supabase.co" />
