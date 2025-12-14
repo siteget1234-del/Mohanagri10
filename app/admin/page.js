@@ -1441,8 +1441,8 @@ export default function AdminDashboard() {
       [
         // Second sample product with different data
         uuidv4(),
-        'Premium Fertilizer उत्तम खत',
-        'पोषण',
+        'Premium Fertilizer ఉత్తమ ఎరువు',
+        'పోషణ',
         'false',
         // Pricing & Stock
         '250',
