@@ -146,7 +146,7 @@ Already implemented in admin dashboard:
 ✅ **Transparent Pricing** - Shows weight and charge clearly  
 ✅ **WhatsApp Integration** - Includes delivery details in order message  
 ✅ **Flexible Configuration** - Admin can update slabs anytime  
-✅ **Customer-Friendly** - Clear breakdown in Marathi language
+✅ **Customer-Friendly** - Clear breakdown in Telugu language
 
 ## Testing Checklist
 
