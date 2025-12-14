@@ -567,11 +567,11 @@ export default function Home() {
 
   const handleWhatsAppCheckout = async () => {
     if (cart.length === 0) {
-      alert('कृपया प्रथम कार्टमध्ये उत्पादने जोडा!');
+      alert('దయచేసి ముందుగా కార్ట్‌లో ఉత్పత్తులను జోడించండి!');
       return;
     }
     if (!deliveryAddress) {
-      alert('कृपया प्रथम डिलिव्हरी पत्ता जोडा!');
+      alert('దయచేసి ముందుగా డెలివరీ చిరునామాను జోడించండి!');
       return;
     }
     
