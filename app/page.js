@@ -764,7 +764,7 @@ export default function Home() {
                 {selectedProduct.name}
               </h1>
               {selectedProduct.specifications?.quantity && (
-                <p className="text-sm text-gray-500 mt-1">प्रति युनिटचे मुल्य • सर्व कर लागू</p>
+                <p className="text-sm text-gray-500 mt-1">యూనిట్ ధర • అన్ని పన్నులతో</p>
               )}
             </div>
           </div>
