@@ -73,14 +73,14 @@ class ErrorBoundary extends React.Component {
                   className="bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3 px-6 rounded-lg transition-all duration-200 flex items-center justify-center space-x-2"
                 >
                   <RefreshCw className="w-5 h-5" />
-                  <span>पुन्हा प्रयत्न करा</span>
+                  <span>మళ్లీ ప్రయత్నించండి</span>
                 </button>
                 <button
                   onClick={this.handleGoHome}
                   className="bg-gray-200 hover:bg-gray-300 text-gray-800 font-bold py-3 px-6 rounded-lg transition-all duration-200 flex items-center justify-center space-x-2"
                 >
                   <Home className="w-5 h-5" />
-                  <span>मुख्यपृष्ठावर जा</span>
+                  <span>హోమ్‌కు వెళ్లండి</span>
                 </button>
               </div>
             </div>
