@@ -1955,7 +1955,7 @@ export default function Home() {
               <h2 className="text-3xl font-bold text-gray-800 mb-2" data-testid="faq-title">
                 वारंवार विचारले जाणारे प्रश्न
               </h2>
-              <p className="text-gray-600">श्री ॲग्रो कृषी सेवा केंद्र - सायगाव (बगळी) ता. चाळीसगांव जि. जळगांव</p>
+              <p className="text-gray-600">मोहन ॲग्री बिज़नेस सेंटर - पुंगनूर – तिरुपति रोड, चोडेपल्ले, जि. चित्तूर, आंध्र प्रदेश</p>
             </div>
             
             <Accordion type="single" collapsible className="bg-white rounded-2xl shadow-lg overflow-hidden">
