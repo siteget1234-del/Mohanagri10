@@ -205,8 +205,8 @@ Total: 2500g = 2.5kg
 Weight: (cartWeight / 1000).toFixed(2) + "kg"
 // Examples: 0.50kg, 1.25kg, 10.00kg
 
-Price: deliveryCharge > 0 ? "₹" + deliveryCharge : "विनामूल्य"
-// Examples: ₹50, ₹120, विनामूल्य
+Price: deliveryCharge > 0 ? "₹" + deliveryCharge : "ఉచితం"
+// Examples: ₹50, ₹120, ఉచితం
 ```
 
 ---
