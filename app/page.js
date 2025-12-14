@@ -1456,13 +1456,13 @@ export default function Home() {
 
         {displayProducts.length === 0 ? (
           <div className="text-center py-12">
-            <p className="text-gray-500 text-lg">अद्याप उत्पादने उपलब्ध नाहीत</p>
+            <p className="text-gray-500 text-lg">ఇంకా ఉత్పత్తులు అందుబాటులో లేవు</p>
             {user && (
               <button
                 onClick={() => router.push('/admin')}
                 className="mt-4 bg-emerald-600 hover:bg-emerald-700 text-white px-6 py-3 rounded-lg font-semibold"
               >
-                अ‍ॅडमिन पॅनेलमधून उत्पादने जोडा
+                అడ్మిన్ ప్యానెల్ నుండి ఉత్పత్తులను జోడించండి
               </button>
             )}
           </div>
