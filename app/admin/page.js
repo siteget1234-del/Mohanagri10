@@ -2238,7 +2238,7 @@ export default function AdminDashboard() {
                 
                 {/* Specifications Section */}
                 <div className="border-t pt-4 mt-4">
-                  <h3 className="text-lg font-bold text-gray-800 mb-3">महत्वाचे गुणधर्म (Specifications)</h3>
+                  <h3 className="text-lg font-bold text-gray-800 mb-3">ముఖ్యమైన లక్షణాలు (Specifications)</h3>
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                     <div>
                       <label className="block text-sm font-semibold text-gray-700 mb-2">घटक (Ingredients)</label>
