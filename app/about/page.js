@@ -252,7 +252,7 @@ export default function AboutUs() {
               <div className="bg-gradient-to-br from-emerald-50 to-blue-50 rounded-2xl p-8 border-2 border-emerald-200">
                 <h2 className="text-2xl font-bold text-gray-800 mb-6 flex items-center">
                   <Phone className="w-7 h-7 text-[#177B3B] mr-2" />
-                  संपर्क माहिती
+                  సంప్రదింపు సమాచారం
                 </h2>
 
                 <div className="space-y-4">
