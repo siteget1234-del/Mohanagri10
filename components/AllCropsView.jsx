@@ -95,8 +95,8 @@ export default function AllCropsView({ blogs, onBack, onSelectCrop, shopData }) 
         {Object.keys(groupedCrops).length === 0 ? (
           <div className="text-center py-12">
             <div className="text-6xl mb-4">🌾</div>
-            <p className="text-gray-500 text-lg mb-2">अद्याप कोणत्याही पिकासाठी पोस्ट उपलब्ध नाहीत</p>
-            <p className="text-gray-400 text-sm">लवकरच आम्ही पिकांबद्दल माहिती जोडू</p>
+            <p className="text-gray-500 text-lg mb-2">ఇంకా ఏ పంట కోసం పోస్ట్‌లు అందుబాటులో లేవు</p>
+            <p className="text-gray-400 text-sm">త్వరలో మేము పంటల గురించి సమాచారం జోడిస్తాము</p>
           </div>
         ) : (
           <div className="space-y-12">
