@@ -2358,13 +2358,13 @@ export default function Home() {
                 >
                   {deliveryAddress ? (
                     <>
-                      <span className="text-lg">ऑर्डर करा</span>
+                      <span className="text-lg">ఆర్డర్ చేయండి</span>
                       <span className="text-xl">💬</span>
                     </>
                   ) : (
                     <>
                       <span className="text-lg">🔒</span>
-                      <span className="text-lg">ऑर्डर करा (पत्ता आवश्यक)</span>
+                      <span className="text-lg">ఆర్డర్ చేయండి (చిరునామా అవసరం)</span>
                     </>
                   )}
                 </button>
