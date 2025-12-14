@@ -2059,24 +2059,24 @@ export default function AdminDashboard() {
                       type="text"
                       value={productForm.name}
                       onChange={(e) => setProductForm(prev => ({ ...prev, name: e.target.value }))}
-                      placeholder="उत्पादनाचे नाव"
+                      placeholder="ఉత్పత్తి పేరు"
                       className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-emerald-500 focus:border-transparent"
                     />
                   </div>
                   <div>
-                    <label className="block text-sm font-semibold text-gray-700 mb-2">Selling Price (विक्री किंमत) *</label>
+                    <label className="block text-sm font-semibold text-gray-700 mb-2">Selling Price (విక్రయ ధర) *</label>
                     <input
                       type="number"
                       value={productForm.price}
                       onChange={(e) => setProductForm(prev => ({ ...prev, price: e.target.value }))}
-                      placeholder="₹ विक्री किंमत"
+                      placeholder="₹ విక్రయ ధర"
                       className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-emerald-500 focus:border-transparent"
                     />
                   </div>
                 </div>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <div>
-                    <label className="block text-sm font-semibold text-gray-700 mb-2">MRP (किरकोळ किंमत)</label>
+                    <label className="block text-sm font-semibold text-gray-700 mb-2">MRP (రిటైల్ ధర)</label>
                     <input
                       type="number"
                       value={productForm.mrp}
@@ -2086,7 +2086,7 @@ export default function AdminDashboard() {
                     />
                   </div>
                   <div>
-                    <label className="block text-sm font-semibold text-gray-700 mb-2">Product Weight (उत्पादन वजन) *</label>
+                    <label className="block text-sm font-semibold text-gray-700 mb-2">Product Weight (ఉత్పత్తి బరువు) *</label>
                     <div className="flex gap-2">
                       <input
                         type="number"
@@ -2293,7 +2293,7 @@ export default function AdminDashboard() {
                       />
                     </div>
                     <div>
-                      <label className="block text-sm font-semibold text-gray-700 mb-2">पिकांसाठी लागू (Applicable Crops)</label>
+                      <label className="block text-sm font-semibold text-gray-700 mb-2">పంటలకు వర్తిస్తుంది (Applicable Crops)</label>
                       <input
                         type="text"
                         value={productForm.specifications.applicableCrops}
@@ -3018,7 +3018,7 @@ export default function AdminDashboard() {
                     onChange={(e) => setBlogForm(prev => ({ ...prev, selectedCrop: e.target.value }))}
                     className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-emerald-500 focus:border-transparent"
                   >
-                    <option value="">सर्व पिके (All Crops)</option>
+                    <option value="">అన్ని పంటలు (All Crops)</option>
                     {CROP_CATEGORIES.map(category => (
                       <optgroup key={category.name} label={category.name}>
                         {category.crops.map(crop => (
@@ -3028,7 +3028,7 @@ export default function AdminDashboard() {
                     ))}
                   </select>
                   <p className="text-xs text-gray-500 mt-2">
-                    💡 विशिष्ट पिकासाठी blog filter करण्यासाठी पीक निवडा. रिक्त ठेवल्यास सर्व users साठी दाखवेल.
+                    💡 నిర్దిష్ట పంట కోసం బ్లాగ్ ఫిల్టర్ చేయడానికి పంటను ఎంచుకోండి. ఖాళీగా ఉంచితే అన్ని వినియోగదారులకు చూపుతుంది.
                   </p>
                 </div>
 
@@ -3037,10 +3037,10 @@ export default function AdminDashboard() {
                   <div className="border-2 border-emerald-200 rounded-lg p-4 bg-emerald-50">
                     <label className="block text-sm font-semibold text-gray-700 mb-3 flex items-center space-x-2">
                       <Package className="w-5 h-5 text-emerald-600" />
-                      <span>उत्पादने जोडा (Attach Products)</span>
+                      <span>ఉత్పత్తులను జోడించండి (Attach Products)</span>
                     </label>
                     <p className="text-xs text-gray-600 mb-3">
-                      या पिकाच्या blog खाली दाखवण्यासाठी उत्पादने निवडा
+                      ఈ పంట బ్లాగ్ క్రింద చూపడానికి ఉత్పత్తులను ఎంచుకోండి
                     </p>
                     
                     {/* Selected Products Display */}
