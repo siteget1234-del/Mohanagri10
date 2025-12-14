@@ -96,8 +96,8 @@ export default function CropView({ cropName, back, shopData, blogs, cart, addToC
         {cropBlogs.length === 0 ? (
           <div className="text-center py-12">
             <div className="text-6xl mb-4">🌾</div>
-            <p className="text-gray-500 text-lg mb-2">या पिकासाठी अद्याप पोस्ट उपलब्ध नाहीत</p>
-            <p className="text-gray-400 text-sm">लवकरच आम्ही या पिकासाठी माहिती जोडू</p>
+            <p className="text-gray-500 text-lg mb-2">ఈ పంటకు ఇంకా పోస్ట్‌లు అందుబాటులో లేవు</p>
+            <p className="text-gray-400 text-sm">త్వరలో మేము ఈ పంటకు సమాచారాన్ని జోడిస్తాము</p>
           </div>
         ) : (
           <div className="space-y-6">
