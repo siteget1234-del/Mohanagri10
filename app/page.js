@@ -661,7 +661,7 @@ export default function Home() {
       name: deliveryAddress?.name || '',
       addressLine: deliveryAddress?.addressLine || '',
       cityVillage: deliveryAddress?.cityVillage || '',
-      state: deliveryAddress?.state || 'आंध्र प्रदेश',
+      state: deliveryAddress?.state || 'ఆంధ్ర ప్రదేశ్',
       pincode: deliveryAddress?.pincode || ''
     });
     setShowAddressDialog(true);
