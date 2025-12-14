@@ -7,9 +7,9 @@ import Head from 'next/head';
  * @param {Object} props - SEO properties
  */
 export default function SEO({
-  title = 'श्री ॲग्रो कृषी सेवा केंद्र - सायगाव (बगळी) चाळीसगांव जळगांव',
-  description = 'कृषी उत्पादने, बियाणे, खते, संरक्षण साधने - सायगाव (बगळी) ता. चाळीसगांव जि. जळगांव, महाराष्ट्र',
-  keywords = 'कृषी, बियाणे, खते, संरक्षण साधने, सायगाव, बगळी, चाळीसगांव, जळगांव, महाराष्ट्र, शेती, agriculture, seeds, fertilizers',
+  title = 'मोहन ॲग्री बिज़नेस सेंटर - पुंगनूर तिरुपति रोड चोडेपल्ले चित्तूर',
+  description = 'कृषी उत्पादने, बियाणे, खते, संरक्षण साधने - पुंगनूर – तिरुपति रोड, चोडेपल्ले, जि. चित्तूर, आंध्र प्रदेश',
+  keywords = 'कृषी, बियाणे, खते, संरक्षण साधने, चोडेपल्ले, पुंगनूर, तिरुपति, चित्तूर, आंध्र प्रदेश, शेती, agriculture, seeds, fertilizers',
   ogImage = '/logo.png',
   ogType = 'website',
   canonicalUrl,
