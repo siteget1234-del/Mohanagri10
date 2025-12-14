@@ -2234,7 +2234,7 @@ export default function Home() {
                                           <div className="w-1.5 h-1.5 rounded-full bg-orange-600"></div>
                                         )}
                                       </div>
-                                      <span>नियमित</span>
+                                      <span>సాధారణ</span>
                                     </div>
                                   </button>
                                   
@@ -2256,7 +2256,7 @@ export default function Home() {
                                           <div className="w-1.5 h-1.5 rounded-full bg-[#177B3B]"></div>
                                         )}
                                       </div>
-                                      <span>बल्क ऑफर</span>
+                                      <span>బల్క్ ఆఫర్</span>
                                     </div>
                                   </button>
                                 </div>
