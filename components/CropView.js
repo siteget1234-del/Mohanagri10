@@ -63,13 +63,13 @@ export default function CropView({ cropName, back, shopData, blogs, cart, addToC
   // Format date (if createdAt exists, otherwise show default)
   const formatDate = (blog) => {
     if (blog.createdAt) {
-      return new Date(blog.createdAt).toLocaleDateString('mr-IN', { 
+      return new Date(blog.createdAt).toLocaleDateString('te-IN', { 
         year: 'numeric', 
         month: 'long', 
         day: 'numeric' 
       });
     }
-    return 'नवीनतम';
+    return 'తాజా';
   };
 
   return (
