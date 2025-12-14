@@ -2254,7 +2254,7 @@ export default function AdminDashboard() {
                       />
                     </div>
                     <div>
-                      <label className="block text-sm font-semibold text-gray-700 mb-2">प्रमाण (Quantity)</label>
+                      <label className="block text-sm font-semibold text-gray-700 mb-2">పరిమాణం (Quantity)</label>
                       <input
                         type="text"
                         value={productForm.specifications.quantity}
@@ -2262,7 +2262,7 @@ export default function AdminDashboard() {
                           ...prev, 
                           specifications: { ...prev.specifications, quantity: e.target.value }
                         }))}
-                        placeholder="उदा: 1 किग्रॅ"
+                        placeholder="ఉదా: 1 కిలో"
                         className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-emerald-500 focus:border-transparent"
                       />
                     </div>
