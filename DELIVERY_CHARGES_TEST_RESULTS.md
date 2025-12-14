@@ -294,7 +294,7 @@ Calculation:
   Charge: ₹40
   
 Display:
-  📦 डिलिव्हरी शुल्क (0.30kg): ₹40 ✓
+  📦 డెలివరీ ఛార్జీలు (0.30kg): ₹40 ✓
 ```
 
 ### Scenario 2: Mixed Products Order
