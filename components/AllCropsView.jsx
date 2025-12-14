@@ -81,10 +81,10 @@ export default function AllCropsView({ blogs, onBack, onSelectCrop, shopData }) 
         <div className="container mx-auto px-4">
           <div className="text-center">
             <h1 className="text-4xl font-bold text-gray-800 mb-2" data-testid="all-crops-title">
-              सर्व पीके
+              అన్ని పంటలు
             </h1>
             <p className="text-gray-600 text-lg">
-              आपल्या पिकाबद्दलची संपूर्ण माहिती येथे उपलब्ध आहे
+              మీ పంట గురించి పూర్తి సమాచారం ఇక్కడ అందుబాటులో ఉంది
             </p>
           </div>
         </div>
