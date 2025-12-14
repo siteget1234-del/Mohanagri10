@@ -339,7 +339,7 @@ export default function AboutUs() {
               className="inline-flex items-center space-x-2 bg-gradient-to-r from-[#177B3B] to-[#01582E] hover:from-[#1a8e45] hover:to-[#016a37] text-white font-bold py-4 px-8 rounded-xl transition-all duration-200 shadow-xl hover:shadow-2xl transform hover:scale-105 active:scale-95"
             >
               <ChevronLeft className="w-5 h-5" />
-              <span>मुख्यपृष्ठावर परत या</span>
+              <span>హోమ్‌కు తిరిగి వెళ్లండి</span>
             </Link>
           </div>
         </div>
