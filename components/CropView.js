@@ -6,16 +6,16 @@ import { applyCloudinaryOptimization } from '@/lib/imageOptimization';
 
 // Crop data with images
 const CROPS_DATA = [
-  { name: 'बटाटा', image: '/images/crops/बटाटा.webp' },
-  { name: 'कोबी', image: '/images/crops/कोबी.webp' },
-  { name: 'डिंक गवार', image: '/images/crops/डिंकगवार.webp' },
-  { name: 'ऊस', image: '/images/crops/ऊस.webp' },
-  { name: 'कापूस', image: '/images/crops/कापूस.webp' },
-  { name: 'टोमॅटो', image: '/images/crops/टोमॅटो.webp' },
-  { name: 'कांदा', image: '/images/crops/कांदा.webp' },
-  { name: 'गहू', image: '/images/crops/गहू.webp' },
-  { name: 'भात', image: '/images/crops/भात.webp' },
-  { name: 'गवार', image: '/images/crops/गवार.webp' }
+  { name: 'బంగాళదుంప', image: '/images/crops/బంగాళదుంప.webp' },
+  { name: 'కాబేజీ', image: '/images/crops/కాబేజీ.webp' },
+  { name: 'క్లస్టర్ బీన్స్', image: '/images/crops/క్లస్టర్ బీన్స్.webp' },
+  { name: 'చెరుకు', image: '/images/crops/చెరుకు.webp' },
+  { name: 'పత్తి', image: '/images/crops/పత్తి.webp' },
+  { name: 'టమాటో', image: '/images/crops/టమాటో.webp' },
+  { name: 'ఉల్లిపాయ', image: '/images/crops/ఉల్లిపాయ.webp' },
+  { name: 'గోధుమ', image: '/images/crops/గోధుమ.webp' },
+  { name: 'వరి', image: '/images/crops/వరి.webp' },
+  { name: 'గోరు చిక్కుడు', image: '/images/crops/గోరు చిక్కుడు.webp' }
 ];
 
 export default function CropView({ cropName, back, shopData, blogs, cart, addToCart, addAllToCart, openCart, onSelectBlog }) {
