@@ -3472,7 +3472,7 @@ export default function AdminDashboard() {
                 <ul className="space-y-2 text-sm text-blue-800">
                   <li className="flex items-start space-x-2">
                     <span className="font-bold mt-0.5">1.</span>
-                    <span><strong>Download the sample CSV</strong> - Contains ALL product fields including specifications (महत्वाचे गुणधर्म), special offers (विशेष ऑफर), pricing, and media</span>
+                    <span><strong>Download the sample CSV</strong> - Contains ALL product fields including specifications (ముఖ్యమైన లక్షణాలు), special offers (ప్రత్యేక ఆఫర్), pricing, and media</span>
                   </li>
                   <li className="flex items-start space-x-2">
                     <span className="font-bold mt-0.5">2.</span>
