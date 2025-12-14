@@ -259,12 +259,12 @@ export default function AboutUs() {
                   <div className="flex items-start space-x-4">
                     <MapPin className="w-6 h-6 text-[#177B3B] flex-shrink-0 mt-1" />
                     <div>
-                      <h3 className="font-bold text-gray-800 mb-1">पत्ता</h3>
+                      <h3 className="font-bold text-gray-800 mb-1">చిరునామా</h3>
                       <p className="text-gray-700 text-lg">
-                        मोहन ॲग्री बिज़नेस सेंटर<br />
-                        पुंगनूर – तिरुपति रोड, चोडेपल्ले<br />
-                        जि. चित्तूर<br />
-                        आंध्र प्रदेश – 517257, भारत
+                        మోహన్ అగ్రి బిజినెస్ సెంటర్<br />
+                        పుంగనూర్ – తిరుపతి రోడ్, చోడేపల్లె<br />
+                        జి. చిత్తూర్<br />
+                        ఆంధ్ర ప్రదేశ్ – 517257, భారతదేశం
                       </p>
                     </div>
                   </div>
@@ -273,7 +273,7 @@ export default function AboutUs() {
                     <div className="flex items-start space-x-4">
                       <Phone className="w-6 h-6 text-[#177B3B] flex-shrink-0 mt-1" />
                       <div>
-                        <h3 className="font-bold text-gray-800 mb-1">फोन</h3>
+                        <h3 className="font-bold text-gray-800 mb-1">ఫోన్</h3>
                         <a 
                           href={`tel:+91${shopData.shop_number}`}
                           className="text-[#177B3B] text-lg font-semibold hover:underline"
@@ -287,10 +287,10 @@ export default function AboutUs() {
                   <div className="flex items-start space-x-4">
                     <Clock className="w-6 h-6 text-[#177B3B] flex-shrink-0 mt-1" />
                     <div>
-                      <h3 className="font-bold text-gray-800 mb-1">कामकाजाचा वेळ</h3>
+                      <h3 className="font-bold text-gray-800 mb-1">పని సమయం</h3>
                       <p className="text-gray-700">
-                        सोमवार - शनिवार: 9:00 AM - 7:00 PM<br />
-                        रविवार: 9:00 AM - 1:00 PM
+                        సోమవారం - శనివారం: 9:00 AM - 7:00 PM<br />
+                        ఆదివారం: 9:00 AM - 1:00 PM
                       </p>
                     </div>
                   </div>
