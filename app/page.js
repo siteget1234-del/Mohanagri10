@@ -1000,7 +1000,7 @@ export default function Home() {
               <div className="bg-emerald-50 px-4 py-3 border-b border-emerald-100">
                 <h2 className="text-lg font-bold text-gray-800 flex items-center space-x-2">
                   <span>📹</span>
-                  <span>वापराची पद्धत</span>
+                  <span>వాడుక విధానం</span>
                 </h2>
               </div>
               <div className="relative w-full" style={{ paddingBottom: '56.25%' }}>
