@@ -14,10 +14,10 @@ import AllGeneralBlogsView from '@/components/AllGeneralBlogsView';
 
 // Predefined Categories - Always show these 4
 const PREDEFINED_CATEGORIES = [
-  { name: 'बीज', icon: 'https://customer-assets.emergentagent.com/job_wave-hello-115/artifacts/k2emiz37_seed.png', slug: 'seeds' },
-  { name: 'पोषण', icon: 'https://customer-assets.emergentagent.com/job_wave-hello-115/artifacts/ipngkbvw_nutrition.png', slug: 'nutrition' },
-  { name: 'संरक्षण', icon: 'https://customer-assets.emergentagent.com/job_wave-hello-115/artifacts/9881c6ec_protection.png', slug: 'protection' },
-  { name: 'हार्डवेअर', icon: 'https://customer-assets.emergentagent.com/job_wave-hello-115/artifacts/qunfy0qm_hardware.png', slug: 'hardware' }
+  { name: 'విత్తనాలు', icon: 'https://customer-assets.emergentagent.com/job_wave-hello-115/artifacts/k2emiz37_seed.png', slug: 'seeds' },
+  { name: 'పోషణ', icon: 'https://customer-assets.emergentagent.com/job_wave-hello-115/artifacts/ipngkbvw_nutrition.png', slug: 'nutrition' },
+  { name: 'రక్షణ', icon: 'https://customer-assets.emergentagent.com/job_wave-hello-115/artifacts/9881c6ec_protection.png', slug: 'protection' },
+  { name: 'హార్డ్‌వేర్', icon: 'https://customer-assets.emergentagent.com/job_wave-hello-115/artifacts/qunfy0qm_hardware.png', slug: 'hardware' }
 ];
 
 // Helper function to add Cloudinary optimizations to image URLs
