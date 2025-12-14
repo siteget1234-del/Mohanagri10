@@ -370,7 +370,7 @@ Display:
 - [x] Clear visual indicators (📦 icon)
 - [x] Weight displayed in user-friendly format (kg)
 - [x] Shows "free delivery" when charge is ₹0
-- [x] All text in Marathi language
+- [x] All text in Telugu language
 - [x] Real-time updates on cart changes
 
 ### Integration
