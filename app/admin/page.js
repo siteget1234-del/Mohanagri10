@@ -2301,7 +2301,7 @@ export default function AdminDashboard() {
                           ...prev, 
                           specifications: { ...prev.specifications, applicableCrops: e.target.value }
                         }))}
-                        placeholder="उदा: ऊस, कापूस, सोयाबीन"
+                        placeholder="ఉదా: చెరుకు, పత్తి, సోయాబీన్"
                         className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-emerald-500 focus:border-transparent"
                       />
                     </div>
