@@ -1455,12 +1455,12 @@ export default function AdminDashboard() {
         '',
         // Specifications (ALL FIELDS - showing different examples)
         'Nitrogen 20%, Phosphorus 10%, Potassium 10%',
-        '5 किलो बॅग (5 Kg Bag)',
-        'जमिनीत मिसळा (Mix with soil)',
-        '15-20 दिवसांत सुधारणा दिसेल (Improvement visible in 15-20 days)',
-        'सर्व पिकांसाठी (For all crops)',
-        'एकर प्रति 10-15 किलो वापरा (Use 10-15 kg per acre)',
-        'पाऊस येण्यापूर्वी वापरा (Use before rainfall)',
+        '5 కిలో సంచి (5 Kg Bag)',
+        'మట్టిలో కలపండి (Mix with soil)',
+        '15-20 రోజులలో మెరుగుదల కనిపిస్తుంది (Improvement visible in 15-20 days)',
+        'అన్ని పంటలకు (For all crops)',
+        'ఎకరానికి 10-15 కిలోలు ఉపయోగించండి (Use 10-15 kg per acre)',
+        'వర్షం రాకముందే ఉపయోగించండి (Use before rainfall)',
         // Special Offers
         '',
         '',
