@@ -941,9 +941,9 @@ export default function Home() {
                           )}
                         </div>
                         <div>
-                          <p className="font-bold text-emerald-800 text-sm">उपलब्ध: {selectedProduct.specialOffer.quantity} नगवर</p>
+                          <p className="font-bold text-emerald-800 text-sm">అందుబాటులో: {selectedProduct.specialOffer.quantity} యూనిట్లకు</p>
                           <p className="text-xs text-emerald-700 font-semibold">
-                            ऑफर किंमत ₹{selectedProduct.specialOffer.offerPricePerUnit}/ प्रति नग
+                            ఆఫర్ ధర ₹{selectedProduct.specialOffer.offerPricePerUnit}/ ప్రతి యూనిట్
                           </p>
                         </div>
                       </div>
@@ -953,7 +953,7 @@ export default function Home() {
                             <span className="text-xl">💰</span>
                             <span className="text-emerald-700 font-bold text-sm">{formatDiscount(bulkPricing.discount)}</span>
                           </div>
-                          <p className="text-xs text-gray-600">एकूण: ₹{Math.round(bulkPricing.total)}</p>
+                          <p className="text-xs text-gray-600">మొత్తం: ₹{Math.round(bulkPricing.total)}</p>
                         </div>
                       )}
                     </div>
