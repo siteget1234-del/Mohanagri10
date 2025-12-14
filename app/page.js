@@ -2162,7 +2162,7 @@ export default function Home() {
               ) : (
                 <div className="bg-red-50 border border-red-200 rounded-lg p-3 flex items-start space-x-2" data-testid="address-error">
                   <span className="text-red-500 text-lg">⚠️</span>
-                  <p className="text-red-700 text-sm font-semibold">कृपया डिलिव्हरी पत्ता जोडा</p>
+                  <p className="text-red-700 text-sm font-semibold">దయచేసి డెలివరీ చిరునామాను జోడించండి</p>
                 </div>
               )}
             </div>
