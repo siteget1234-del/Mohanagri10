@@ -51,13 +51,13 @@ export default function AboutUs() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "LocalBusiness",
-            "name": "मोहन ॲग्री बिज़नेस सेंटर",
-            "description": "कृषी उत्पादने, बियाणे, खते, संरक्षण साधने आणि हार्डवेअर उपलब्ध",
+            "name": "మోహన్ అగ్రి బిజినెస్ సెంటర్",
+            "description": "వ్యవసాయ ఉత్పత్తులు, విత్తనాలు, ఎరువులు, రక్షణ సాధనాలు మరియు హార్డ్‌వేర్ అందుబాటులో ఉన్నాయి",
             "address": {
               "@type": "PostalAddress",
-              "streetAddress": "पुंगनूर – तिरुपति रोड, चोडेपल्ले",
-              "addressLocality": "चित्तूर",
-              "addressRegion": "आंध्र प्रदेश",
+              "streetAddress": "పుంగనూర్ – తిరుపతి రోడ్, చోడేపల్లె",
+              "addressLocality": "చిత్తూర్",
+              "addressRegion": "ఆంధ్ర ప్రదేశ్",
               "postalCode": "517257",
               "addressCountry": "IN"
             },
