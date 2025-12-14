@@ -2173,8 +2173,8 @@ export default function Home() {
                   <div className="bg-gray-100 w-24 h-24 rounded-full flex items-center justify-center mx-auto mb-4">
                     <ShoppingCart className="w-12 h-12 text-gray-400" />
                   </div>
-                  <p className="text-gray-500 text-lg font-semibold">तुमची कार्ट रिकामी आहे</p>
-                  <p className="text-gray-400 text-sm mt-2">खरेदी सुरू करण्यासाठी उत्पादने जोडा</p>
+                  <p className="text-gray-500 text-lg font-semibold">మీ కార్ట్ ఖాళీగా ఉంది</p>
+                  <p className="text-gray-400 text-sm mt-2">షాపింగ్ ప్రారంభించడానికి ఉత్పత్తులను జోడించండి</p>
                 </div>
               ) : (
                 <div className="space-y-4">
