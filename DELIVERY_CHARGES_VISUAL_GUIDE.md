@@ -158,22 +158,22 @@ Display: "विनामूल्य"
 ### Cart Drawer - Delivery Line Item
 ```
 ┌─────────────────────────────────────────┐
-│  📦 डिलिव्हरी शुल्क (2.50kg)    ₹120   │
+│  📦 డెలివరీ ఛార్జీలు (2.50kg)    ₹120   │
 └─────────────────────────────────────────┘
     │         │             │          │
     │         │             │          └─ Price in ₹
     │         │             └─ Weight in kg (2 decimals)
-    │         └─ "Delivery Charge" in Marathi
+    │         └─ "Delivery Charge" in Telugu
     └─ Package icon
 ```
 
 ### Free Delivery Display
 ```
 ┌─────────────────────────────────────────┐
-│  📦 डिलिव्हरी शुल्क (0.50kg)  विनामूल्य│
+│  📦 డెలివరీ ఛార్జీలు (0.50kg)  ఉచితం│
 └─────────────────────────────────────────┘
                                   │
-                                  └─ "Free" in Marathi
+                                  └─ "Free" in Telugu
 ```
 
 ---
