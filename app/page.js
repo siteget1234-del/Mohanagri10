@@ -1687,7 +1687,7 @@ export default function Home() {
                       </span>
                     </button>
                   )),
-                  // Add "सर्व पीके" button as 7th item
+                  // Add "అన్ని పంటలు" button as 7th item
                   <button
                     key="all-crops"
                     onClick={() => setShowAllCrops(true)}
@@ -1756,7 +1756,7 @@ export default function Home() {
                     day: 'numeric' 
                   });
                 }
-                return 'नवीनतम';
+                return 'తాజా';
               };
               
               return (
@@ -1803,7 +1803,7 @@ export default function Home() {
                             
                             {/* Read More Link */}
                             <div className="flex items-center text-[#177B3B] font-bold text-base">
-                              <span>संपूर्ण वाचा</span>
+                              <span>పూర్తిగా చదవండి</span>
                               <svg className="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                               </svg>
@@ -1850,7 +1850,7 @@ export default function Home() {
                             
                             {/* Read More Link */}
                             <div className="flex items-center text-[#177B3B] font-semibold text-sm">
-                              <span>संपूर्ण वाचा</span>
+                              <span>పూర్తిగా చదవండి</span>
                               <svg className="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                               </svg>
@@ -2052,7 +2052,7 @@ export default function Home() {
         <footer className="bg-gradient-to-r from-[#177B3B] to-[#01582E] text-white py-8 mt-auto rounded-t-[32px]">
           <div className="container mx-auto px-4">
             <div className="flex items-center justify-between mb-4">
-              <h3 className="text-xl font-bold">आमच्याशी संपर्क साधा</h3>
+              <h3 className="text-xl font-bold">మమ్మల్ని సంప్రదించండి</h3>
               {/* Social Media Icons inline */}
               {shopData?.social_links && (shopData.social_links.instagram || shopData.social_links.facebook || shopData.social_links.youtube) && (
                 <div className="flex items-center space-x-3">
@@ -2107,7 +2107,7 @@ export default function Home() {
               </div>
               <div className="flex items-center space-x-2">
                 <span className="text-red-400">📞</span>
-                <a href={`tel:${shopData?.shop_number}`} className="hover:text-emerald-200">फोन: {shopData?.shop_number || '0000000000'}</a>
+                <a href={`tel:${shopData?.shop_number}`} className="hover:text-emerald-200">ఫోన్: {shopData?.shop_number || '0000000000'}</a>
               </div>
             </div>
             
@@ -2442,7 +2442,7 @@ export default function Home() {
                 {/* State (Prefilled) */}
                 <div>
                   <label className="block text-sm font-bold text-gray-700 mb-2">
-                    राज्य <span className="text-red-500">*</span>
+                    రాష్ట్రం <span className="text-red-500">*</span>
                   </label>
                   <input
                     type="text"
@@ -2456,7 +2456,7 @@ export default function Home() {
                 {/* Pincode */}
                 <div>
                   <label className="block text-sm font-bold text-gray-700 mb-2">
-                    पिनकोड <span className="text-red-500">*</span>
+                    పిన్‌కోడ్ <span className="text-red-500">*</span>
                   </label>
                   <input
                     type="text"
@@ -2465,7 +2465,7 @@ export default function Home() {
                       const value = e.target.value.replace(/\D/g, '').slice(0, 6);
                       setAddressForm({ ...addressForm, pincode: value });
                     }}
-                    placeholder="६ अंकी"
+                    placeholder="6 అంకెలు"
                     maxLength="6"
                     className="w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:border-[#177B3B] focus:outline-none transition"
                     data-testid="address-pincode-input"
@@ -2499,7 +2499,7 @@ export default function Home() {
           <div className="absolute right-0 top-0 bottom-0 w-80 bg-white shadow-2xl transform transition-transform duration-300 ease-out">
             {/* Sidebar Header */}
             <div className="bg-gradient-to-r from-[#177B3B] to-[#01582E] text-white p-6 flex items-center justify-between">
-              <h2 className="text-xl font-bold">मेनू</h2>
+              <h2 className="text-xl font-bold">మెనూ</h2>
               <button 
                 onClick={() => setShowSidebar(false)}
                 className="p-2 hover:bg-white/10 rounded-lg transition"
@@ -2549,7 +2549,7 @@ export default function Home() {
                     data-testid="sidebar-about-us"
                   >
                     <Info className="w-5 h-5 text-emerald-600" />
-                    <span className="font-medium">आमच्याबद्दल</span>
+                    <span className="font-medium">మా గురించి</span>
                   </button>
                   <button
                     onClick={() => {
@@ -2560,19 +2560,19 @@ export default function Home() {
                     data-testid="sidebar-contact-support"
                   >
                     <HelpCircle className="w-5 h-5 text-emerald-600" />
-                    <span className="font-medium">संपर्क साधा</span>
+                    <span className="font-medium">సంప్రదించండి</span>
                   </button>
                   <button
                     onClick={() => {
                       if (navigator.share) {
                         navigator.share({
                           title: shopData?.shop_name || 'Shop Name',
-                          text: 'हे अ‍ॅप पहा!',
+                          text: 'ఈ యాప్ చూడండి!',
                           url: window.location.origin
                         }).catch(() => {});
                       } else {
                         navigator.clipboard.writeText(window.location.origin);
-                        alert('लिंक कॉपी केली!');
+                        alert('లింక్ కాపీ అయింది!');
                       }
                       setShowSidebar(false);
                     }}
@@ -2580,7 +2580,7 @@ export default function Home() {
                     data-testid="sidebar-share-app"
                   >
                     <Share2 className="w-5 h-5 text-emerald-600" />
-                    <span className="font-medium">अ‍ॅप शेअर करा</span>
+                    <span className="font-medium">యాప్ షేర్ చేయండి</span>
                   </button>
                   
                   {/* Divider */}
