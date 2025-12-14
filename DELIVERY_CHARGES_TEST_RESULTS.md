@@ -316,7 +316,7 @@ Calculation:
   Charge: ₹120
   
 Display:
-  📦 डिलिव्हरी शुल्क (3.50kg): ₹120 ✓
+  📦 డెలివరీ ఛార్జీలు (3.50kg): ₹120 ✓
 ```
 
 ### Scenario 3: Bulk Order (Exceeds All Slabs)
