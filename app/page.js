@@ -1953,9 +1953,9 @@ export default function Home() {
           <div className="container mx-auto px-4 max-w-4xl">
             <div className="text-center mb-8">
               <h2 className="text-3xl font-bold text-gray-800 mb-2" data-testid="faq-title">
-                वारंवार विचारले जाणारे प्रश्न
+                తరచుగా అడిగే ప్రశ్నలు
               </h2>
-              <p className="text-gray-600">मोहन ॲग्री बिज़नेस सेंटर - पुंगनूर – तिरुपति रोड, चोडेपल्ले, जि. चित्तूर, आंध्र प्रदेश</p>
+              <p className="text-gray-600">మోహన్ అగ్రి బిజినెస్ సెంటర్ - పుంగనూరు – తిరుపతి రోడ్, చోడేపల్లె, జిల్లా. చిత్తూరు, ఆంధ్ర ప్రదేశ్</p>
             </div>
             
             <Accordion type="single" collapsible className="bg-white rounded-2xl shadow-lg overflow-hidden">
