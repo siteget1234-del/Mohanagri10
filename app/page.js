@@ -1023,7 +1023,7 @@ export default function Home() {
               <div className="bg-emerald-50 px-4 py-3 border-b border-emerald-100">
                 <h2 className="text-lg font-bold text-gray-800 flex items-center space-x-2">
                   <span>⭐</span>
-                  <span>महत्वाचे गुणधर्म</span>
+                  <span>ముఖ్యమైన లక్షణాలు</span>
                 </h2>
               </div>
               <div className="p-4">
