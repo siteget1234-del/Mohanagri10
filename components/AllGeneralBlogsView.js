@@ -67,10 +67,10 @@ export default function AllGeneralBlogsView({ blogs, onBack, onSelectBlog, shopD
             data-testid="back-from-all-general-blogs-btn"
           >
             <ChevronLeft className="w-5 h-5" />
-            <span>मुख्यपृष्ठ</span>
+            <span>హోమ్</span>
           </button>
           <h1 className="text-xl font-bold" data-testid="all-general-blogs-title">
-            सर्व कृषी माहिती
+            అన్ని వ్యవసాయ సమాచారం
           </h1>
           <div className="w-16"></div>
         </div>
