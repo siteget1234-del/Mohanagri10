@@ -323,10 +323,10 @@ export default function AboutUs() {
               {/* Commitment Section */}
               <div className="mt-8 text-center bg-gradient-to-r from-[#177B3B]/10 to-[#01582E]/10 rounded-2xl p-8 border-2 border-[#177B3B]/30">
                 <Users className="w-16 h-16 text-[#177B3B] mx-auto mb-4" />
-                <h2 className="text-2xl font-bold text-gray-800 mb-3">आमची वचनबद्धता</h2>
+                <h2 className="text-2xl font-bold text-gray-800 mb-3">మా నిబద్ధత</h2>
                 <p className="text-gray-700 text-lg leading-relaxed">
-                  मोहन ॲग्री बिज़नेस सेंटर - शेतकऱ्यांच्या समृद्धीसाठी तुमचा विश्वासू भागीदार!<br />
-                  आम्ही शेतकऱ्यांच्या प्रत्येक गरजेची काळजी घेतो आणि त्यांच्या यशासाठी सतत प्रयत्नशील आहोत.
+                  మోహన్ అగ్రి బిజినెస్ సెంటర్ - రైతుల శ్రేయస్సు కోసం మీ విశ్వసనీయ భాగస్వామి!<br />
+                  మేము రైతుల ప్రతి అవసరాన్ని జాగ్రత్తగా చూసుకుంటాము మరియు వారి విజయం కోసం నిరంతరం కృషి చేస్తాము.
                 </p>
               </div>
             </div>
