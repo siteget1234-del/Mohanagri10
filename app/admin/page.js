@@ -3281,7 +3281,7 @@ export default function AdminDashboard() {
                           {blog.attachedProducts && blog.attachedProducts.length > 0 && (
                             <span className="inline-flex items-center bg-blue-100 text-blue-800 text-xs font-semibold px-2 py-1 rounded">
                               <Package className="w-3 h-3 mr-1" />
-                              {blog.attachedProducts.length} उत्पादने
+                              {blog.attachedProducts.length} ఉత్పత్తులు
                             </span>
                           )}
                         </div>
