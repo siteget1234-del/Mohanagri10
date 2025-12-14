@@ -65,7 +65,7 @@ export default function Home() {
     name: '', 
     addressLine: '', 
     cityVillage: '', 
-    state: 'आंध्र प्रदेश', 
+    state: 'ఆంధ్ర ప్రదేశ్', 
     pincode: '' 
   });
   
