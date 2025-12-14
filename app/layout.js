@@ -35,7 +35,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="mr">
+    <html lang="te">
       <head>
         {/* Preconnect to external domains for faster loading */}
         <link rel="preconnect" href="https://customer-assets.emergentagent.com" crossOrigin="anonymous" />
