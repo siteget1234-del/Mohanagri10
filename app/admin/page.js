@@ -2280,7 +2280,7 @@ export default function AdminDashboard() {
                       />
                     </div>
                     <div>
-                      <label className="block text-sm font-semibold text-gray-700 mb-2">परिणामकारकता (Effectiveness)</label>
+                      <label className="block text-sm font-semibold text-gray-700 mb-2">ప్రభావం (Effectiveness)</label>
                       <input
                         type="text"
                         value={productForm.specifications.effectiveness}
@@ -2288,7 +2288,7 @@ export default function AdminDashboard() {
                           ...prev, 
                           specifications: { ...prev.specifications, effectiveness: e.target.value }
                         }))}
-                        placeholder="उदा: 7-10 दिवसात"
+                        placeholder="ఉదా: 7-10 రోజులలో"
                         className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-emerald-500 focus:border-transparent"
                       />
                     </div>
