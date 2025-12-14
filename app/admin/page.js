@@ -1323,10 +1323,10 @@ export default function AdminDashboard() {
         'price', 'mrp', 'weight_grams', 'offer', 'stockQuantity',
         // Media
         'image', 'videoUrl',
-        // Specifications (महत्वाचे गुणधर्म)
+        // Specifications (ముఖ్యమైన లక్షణాలు)
         'spec_ingredients', 'spec_quantity', 'spec_usageMethod', 
         'spec_effectiveness', 'spec_applicableCrops', 'spec_additionalInfo', 'spec_specialNotes',
-        // Special Offers (विशेष ऑफर)
+        // Special Offers (ప్రత్యేక ఆఫర్)
         'specialOffer_name', 'specialOffer_quantity', 'specialOffer_pricePerUnit'
       ];
 
