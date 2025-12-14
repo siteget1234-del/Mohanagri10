@@ -83,7 +83,7 @@ export default function CropView({ cropName, back, shopData, blogs, cart, addToC
             data-testid="back-from-crop-btn"
           >
             <ChevronLeft className="w-5 h-5" />
-            <span>मुख्यपृष्ठ</span>
+            <span>హోమ్</span>
           </button>
           <h1 className="text-xl font-bold" data-testid="crop-view-title">
             {cropName}
