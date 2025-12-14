@@ -85,9 +85,9 @@ export default function AboutUs() {
                 className="flex items-center space-x-2 hover:bg-white/10 px-3 py-2 rounded-xl transition bg-white/5 backdrop-blur-sm"
               >
                 <ChevronLeft className="w-5 h-5" />
-                <span>मुख्यपृष्ठ</span>
+                <span>హోమ్</span>
               </Link>
-              <h1 className="text-lg font-bold">आमच्याबद्दल</h1>
+              <h1 className="text-lg font-bold">మా గురించి</h1>
             </div>
           </div>
         </header>
