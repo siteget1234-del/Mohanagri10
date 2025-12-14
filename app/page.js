@@ -1031,31 +1031,31 @@ export default function Home() {
                   <tbody className="divide-y divide-gray-200">
                     {selectedProduct.specifications.ingredients && (
                       <tr>
-                        <td className="py-3 pr-4 font-semibold text-gray-700">घटक</td>
+                        <td className="py-3 pr-4 font-semibold text-gray-700">పదార్థాలు</td>
                         <td className="py-3 text-gray-600">{selectedProduct.specifications.ingredients}</td>
                       </tr>
                     )}
                     {selectedProduct.specifications.quantity && (
                       <tr>
-                        <td className="py-3 pr-4 font-semibold text-gray-700">प्रमाण</td>
+                        <td className="py-3 pr-4 font-semibold text-gray-700">పరిమాణం</td>
                         <td className="py-3 text-gray-600">{selectedProduct.specifications.quantity}</td>
                       </tr>
                     )}
                     {selectedProduct.specifications.usageMethod && (
                       <tr>
-                        <td className="py-3 pr-4 font-semibold text-gray-700">वापरण्याची पद्धत</td>
+                        <td className="py-3 pr-4 font-semibold text-gray-700">వినియోగ పద్ధతి</td>
                         <td className="py-3 text-gray-600">{selectedProduct.specifications.usageMethod}</td>
                       </tr>
                     )}
                     {selectedProduct.specifications.effectiveness && (
                       <tr>
-                        <td className="py-3 pr-4 font-semibold text-gray-700">परिणामकारकता</td>
+                        <td className="py-3 pr-4 font-semibold text-gray-700">ప్రభావం</td>
                         <td className="py-3 text-gray-600">{selectedProduct.specifications.effectiveness}</td>
                       </tr>
                     )}
                     {selectedProduct.specifications.applicableCrops && (
                       <tr>
-                        <td className="py-3 pr-4 font-semibold text-gray-700">पिकांसाठी लागू</td>
+                        <td className="py-3 pr-4 font-semibold text-gray-700">వర్తించే పంటలు</td>
                         <td className="py-3 text-gray-600">{selectedProduct.specifications.applicableCrops}</td>
                       </tr>
                     )}
