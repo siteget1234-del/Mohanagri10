@@ -49,10 +49,10 @@ class ErrorBoundary extends React.Component {
                 <AlertCircle className="w-8 h-8 text-red-600" />
               </div>
               <h1 className="text-2xl font-bold text-gray-800 mb-2">
-                काहीतरी चूक झाली!
+                ఏదో తప్పు జరిగింది!
               </h1>
               <p className="text-gray-600 mb-6">
-                आम्ही या समस्येवर काम करत आहोत. कृपया पुन्हा प्रयत्न करा.
+                మేము ఈ సమస్యపై పని చేస్తున్నాము. దయచేసి మళ్లీ ప్రయత్నించండి.
               </p>
               
               {process.env.NODE_ENV === 'development' && this.state.error && (
