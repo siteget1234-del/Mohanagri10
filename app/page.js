@@ -1403,7 +1403,7 @@ export default function Home() {
                 </div>
                 <h3 className="text-xs font-semibold text-gray-800 text-center leading-tight">{category.name}</h3>
                 <span className={`text-[10px] font-bold ${category.count > 0 ? 'text-[#177B3B]' : 'text-gray-400'}`}>
-                  {category.count > 0 ? `${category.count} उत्पादने` : '0 उत्पादने'}
+                  {category.count > 0 ? `${category.count} ఉత్పత్తులు` : '0 ఉత్పత్తులు'}
                 </span>
               </button>
             ))}
