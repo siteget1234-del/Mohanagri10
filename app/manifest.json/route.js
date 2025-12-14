@@ -1,9 +1,9 @@
 // PWA manifest route
 export async function GET() {
   const manifest = {
-    name: 'श्री ॲग्रो कृषी सेवा केंद्र',
-    short_name: 'श्री ॲग्रो कृषी',
-    description: 'कृषी उत्पादने, बियाणे, खते, संरक्षण साधने - सायगाव (बगळी) ता. चाळीसगांव जि. जळगांव, महाराष्ट्र',
+    name: 'मोहन ॲग्री बिज़नेस सेंटर',
+    short_name: 'मोहन ॲग्री बिज़नेस',
+    description: 'कृषी उत्पादने, बियाणे, खते, संरक्षण साधने - पुंगनूर – तिरुपति रोड, चोडेपल्ले, जि. चित्तूर, आंध्र प्रदेश',
     start_url: '/',
     display: 'standalone',
     background_color: '#ffffff',
