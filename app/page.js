@@ -967,10 +967,10 @@ export default function Home() {
           <div className="bg-white rounded-xl shadow-md p-4">
             <div className="flex items-center justify-between">
               <div>
-                <p className="text-sm font-bold text-gray-800 mb-1">प्रमाण निवडा</p>
+                <p className="text-sm font-bold text-gray-800 mb-1">పరిమాణం ఎంచుకోండి</p>
                 {hasSpecialOffer && productQuantity >= selectedProduct.specialOffer.quantity && currentOfferType === 'bulk' && (
                   <p className="text-xs text-emerald-600">
-                    {bulkPricing.itemsAtOfferPrice} ऑफर + {bulkPricing.itemsAtRegularPrice > 0 ? `${bulkPricing.itemsAtRegularPrice} नियमित` : ''}
+                    {bulkPricing.itemsAtOfferPrice} ఆఫర్ + {bulkPricing.itemsAtRegularPrice > 0 ? `${bulkPricing.itemsAtRegularPrice} సాధారణ` : ''}
                   </p>
                 )}
               </div>
