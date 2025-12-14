@@ -741,7 +741,7 @@ export default function Home() {
                 data-testid="back-btn"
               >
                 <ChevronLeft className="w-5 h-5" />
-                <span>परत</span>
+                <span>వెనకకు</span>
               </button>
               <span className="text-sm font-semibold">{shopData?.shop_name} : {selectedProduct.category}</span>
             </div>
