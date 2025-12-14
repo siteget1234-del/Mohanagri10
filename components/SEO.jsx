@@ -23,7 +23,7 @@ export default function SEO({
       {/* Primary Meta Tags */}
       <title>{title}</title>
       <meta name="description" content={description} />
-      <meta name=\"keywords\" content={keywords} />
+      <meta name="keywords" content={keywords} />
       {noindex && <meta name=\"robots\" content=\"noindex, nofollow\" />}
       
       {/* Canonical URL */}
