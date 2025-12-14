@@ -68,10 +68,10 @@ export default function AdminDashboard() {
 
   // Predefined Categories
   const PREDEFINED_CATEGORIES = [
-    { name: 'बीज', icon: '🌱', slug: 'seeds' },
-    { name: 'पोषण', icon: '🌿', slug: 'nutrition' },
-    { name: 'संरक्षण', icon: '🛡️', slug: 'protection' },
-    { name: 'हार्डवेअर', icon: '🔧', slug: 'hardware' }
+    { name: 'విత్తనాలు', icon: '🌱', slug: 'seeds' },
+    { name: 'పోషణ', icon: '🌿', slug: 'nutrition' },
+    { name: 'రక్షణ', icon: '🛡️', slug: 'protection' },
+    { name: 'హార్డ్‌వేర్', icon: '🔧', slug: 'hardware' }
   ];
 
   // Product Form
