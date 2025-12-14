@@ -47,13 +47,13 @@ export default function AllGeneralBlogsView({ blogs, onBack, onSelectBlog, shopD
   // Format date
   const formatDate = (blog) => {
     if (blog.createdAt) {
-      return new Date(blog.createdAt).toLocaleDateString('mr-IN', { 
+      return new Date(blog.createdAt).toLocaleDateString('te-IN', { 
         year: 'numeric', 
         month: 'long', 
         day: 'numeric' 
       });
     }
-    return 'नवीनतम';
+    return 'తాజా';
   };
 
   return (
