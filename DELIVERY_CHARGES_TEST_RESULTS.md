@@ -206,10 +206,10 @@ const cartItemCount = cart.reduce((sum, item) => sum + item.quantity, 0);
 
 ```javascript
 const generateWhatsAppMessage = () => {
-  let message = `दुकान: ${shopData?.shop_name || 'Shop Name'}\n\n`;
-  message += `ग्राहक नाव: ${deliveryAddress?.name || ''}\n`;
-  message += `पत्ता: ${deliveryAddress?.addressLine || ''}, ${deliveryAddress?.cityVillage || ''}, ${deliveryAddress?.state || ''}, ${deliveryAddress?.pincode || ''}\n\n`;
-  message += 'मला खरेदी करायची आहे:\n\n';
+  let message = `దుకాణం: ${shopData?.shop_name || 'Shop Name'}\n\n`;
+  message += `కస్టమర్ పేరు: ${deliveryAddress?.name || ''}\n`;
+  message += `చిరునామా: ${deliveryAddress?.addressLine || ''}, ${deliveryAddress?.cityVillage || ''}, ${deliveryAddress?.state || ''}, ${deliveryAddress?.pincode || ''}\n\n`;
+  message += 'నాకు కొనుగోలు చేయాలి:\n\n';
   
   // Product items...
   cartTotals.items.forEach((item, index) => {
@@ -217,23 +217,23 @@ const generateWhatsAppMessage = () => {
   });
   
   if (cartTotals.discount > 0) {
-    message += `\nमूल्य: ₹${Math.round(cartTotals.subtotal)}\n`;
-    message += `डिस्काउंट: -₹${Math.round(cartTotals.discount)}\n`;
+    message += `\nవిలువ: ₹${Math.round(cartTotals.subtotal)}\n`;
+    message += `తగ్గింపు: -₹${Math.round(cartTotals.discount)}\n`;
   }
   
   // ✓ PRODUCT TOTAL - NEW
-  message += `\nउत्पादने एकूण: ₹${Math.round(cartTotals.total)}\n`;
+  message += `\nఉత్పత్తుల మొత్తం: ₹${Math.round(cartTotals.total)}\n`;
   
   // ✓ DELIVERY CHARGE - NEW
   if (deliveryCharge > 0) {
     const weightInKg = (cartWeight / 1000).toFixed(2);
-    message += `डिलिव्हरी शुल्क (${weightInKg}kg): ₹${deliveryCharge}\n`;
+    message += `డెలివరీ ఛార్జీలు (${weightInKg}kg): ₹${deliveryCharge}\n`;
   } else {
-    message += `डिलिव्हरी शुल्क: विनामूल्य\n`;
+    message += `డెలివరీ ఛార్జీలు: ఉచితం\n`;
   }
   
   // ✓ FINAL TOTAL - UPDATED
-  message += `\nएकूण देय रक्कम: ₹${Math.round(totalAmount)}`;
+  message += `\nచెల్లించవలసిన మొత్తం: ₹${Math.round(totalAmount)}`;
   
   return encodeURIComponent(message);
 };
