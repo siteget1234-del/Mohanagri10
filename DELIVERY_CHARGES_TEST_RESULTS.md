@@ -336,7 +336,7 @@ Calculation:
   Charge: ₹200
   
 Display:
-  📦 डिलिव्हरी शुल्क (20.00kg): ₹200 ✓
+  📦 డెలివరీ ఛార్జీలు (20.00kg): ₹200 ✓
 ```
 
 ### Scenario 4: No Delivery Slabs Configured
