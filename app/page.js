@@ -2596,7 +2596,7 @@ export default function Home() {
                     data-testid="sidebar-admin-login"
                   >
                     <ExternalLink className="w-4 h-4" />
-                    <span>अ‍ॅडमिन लॉगिन</span>
+                    <span>అడ్మిన్ లాగిన్</span>
                   </button>
                 </>
               )}
