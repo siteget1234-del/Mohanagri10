@@ -203,9 +203,9 @@ export default function AboutUs() {
                       <span className="text-white font-bold">✓</span>
                     </div>
                     <div>
-                      <h3 className="font-bold text-gray-800 text-lg mb-1">प्रामाणिक आणि विश्वसनीय</h3>
+                      <h3 className="font-bold text-gray-800 text-lg mb-1">ప్రామాణికం మరియు విశ్వసనీయం</h3>
                       <p className="text-gray-700">
-                        आम्ही फक्त प्रमाणित आणि उच्च दर्जाची उत्पादने पुरवतो. शेतकऱ्यांचा विश्वास हीच आमची ताकद आहे.
+                        మేము ధృవీకరించబడిన మరియు అధిక నాణ్యత గల ఉత్పత్తులను మాత్రమే అందిస్తాము. రైతుల విశ్వాసమే మా బలం.
                       </p>
                     </div>
                   </div>
@@ -215,9 +215,9 @@ export default function AboutUs() {
                       <span className="text-white font-bold">✓</span>
                     </div>
                     <div>
-                      <h3 className="font-bold text-gray-800 text-lg mb-1">तांत्रिक मार्गदर्शन</h3>
+                      <h3 className="font-bold text-gray-800 text-lg mb-1">సాంకేతిక మార్గదర్శకత్వం</h3>
                       <p className="text-gray-700">
-                        उत्पादनांबरोबरच आम्ही शेतकऱ्यांना योग्य मार्गदर्शन आणि तांत्रिक सल्ला देतो.
+                        ఉత్పత్తులతో పాటు మేము రైతులకు సరైన మార్గదర్శకత్వం మరియు సాంకేతిక సలహాలు అందిస్తాము.
                       </p>
                     </div>
                   </div>
@@ -227,9 +227,9 @@ export default function AboutUs() {
                       <span className="text-white font-bold">✓</span>
                     </div>
                     <div>
-                      <h3 className="font-bold text-gray-800 text-lg mb-1">स्पर्धात्मक किंमती</h3>
+                      <h3 className="font-bold text-gray-800 text-lg mb-1">పోటీ ధరలు</h3>
                       <p className="text-gray-700">
-                        आम्ही गुणवत्तेशी तडजोड न करता स्पर्धात्मक किंमतीत उत्पादने उपलब्ध करवतो.
+                        మేము నాణ్యతతో రాజీ పడకుండా పోటీ ధరలలో ఉత్పత్తులను అందుబాటులో ఉంచుతాము.
                       </p>
                     </div>
                   </div>
@@ -239,9 +239,9 @@ export default function AboutUs() {
                       <span className="text-white font-bold">✓</span>
                     </div>
                     <div>
-                      <h3 className="font-bold text-gray-800 text-lg mb-1">डिलिव्हरी सुविधा</h3>
+                      <h3 className="font-bold text-gray-800 text-lg mb-1">డెలివరీ సౌకర్యం</h3>
                       <p className="text-gray-700">
-                        आपल्या दारापर्यंत उत्पादने पोहोचवण्यासाठी आम्ही डिलिव्हरी सुविधा देतो.
+                        మీ ఇంటి వద్దకే ఉత్పత్తులను చేరవేయడానికి మేము డెలివరీ సౌకర్యాన్ని అందిస్తాము.
                       </p>
                     </div>
                   </div>
