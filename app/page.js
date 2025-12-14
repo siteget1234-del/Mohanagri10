@@ -527,10 +527,10 @@ export default function Home() {
 
   const generateWhatsAppMessage = () => {
     // Shop and customer details
-    let message = `दुकान: ${shopData?.shop_name || 'Shop Name'}\n\n`;
-    message += `ग्राहक नाव: ${deliveryAddress?.name || ''}\n`;
-    message += `पत्ता: ${deliveryAddress?.addressLine || ''}, ${deliveryAddress?.cityVillage || ''}, ${deliveryAddress?.state || ''}, ${deliveryAddress?.pincode || ''}\n\n`;
-    message += 'मला खरेदी करायची आहे:\n\n';
+    let message = `దుకాణం: ${shopData?.shop_name || 'Shop Name'}\n\n`;
+    message += `కస్టమర్ పేరు: ${deliveryAddress?.name || ''}\n`;
+    message += `చిరునామా: ${deliveryAddress?.addressLine || ''}, ${deliveryAddress?.cityVillage || ''}, ${deliveryAddress?.state || ''}, ${deliveryAddress?.pincode || ''}\n\n`;
+    message += 'నాకు కొనుగోలు చేయాలి:\n\n';
     
     cartTotals.items.forEach((item, index) => {
       const pricing = item.pricing;
