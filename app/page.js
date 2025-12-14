@@ -2127,8 +2127,8 @@ export default function Home() {
           <div className="absolute right-0 top-0 h-full w-full max-w-md bg-white shadow-2xl flex flex-col">
             <div className="bg-gradient-to-r from-[#177B3B] to-[#01582E] text-white p-5 flex items-center justify-between">
               <div>
-                <h2 className="text-2xl font-bold">माझी कार्ट</h2>
-                <p className="text-sm text-white/80">{cartItemCount} वस्तू</p>
+                <h2 className="text-2xl font-bold">నా కార్ట్</h2>
+                <p className="text-sm text-white/80">{cartItemCount} వస్తువులు</p>
               </div>
               <button onClick={() => setShowCart(false)} className="hover:bg-[#177B3B]/80 p-2 rounded-full transition">
                 <X className="w-6 h-6" />
