@@ -102,7 +102,7 @@ id,name,price,mrp,offer,description,category,image,videoUrl,stockQuantity,featur
 
 ### Example Row
 ```
-uuid-here,Sample Product नमुना,100,120,16% OFF,Product description,बीज,https://example.com/image.jpg,https://youtube.com/watch?v=example,50,true,NPK 19:19:19,1 किग्रॅ,फवारणी,7-10 दिवसात,ऊस कापूस,Additional info,Special notes,खरेदी करा 10,10,90
+uuid-here,Sample Product నమూనా,100,120,16% OFF,Product description,విత్తనాలు,https://example.com/image.jpg,https://youtube.com/watch?v=example,50,true,NPK 19:19:19,1 కిలో,స్ప్రే,7-10 రోజులలో,చెరకు పత్తి,Additional info,Special notes,కొనుగోలు చేయండి 10,10,90
 ```
 
 ## Import Behavior
