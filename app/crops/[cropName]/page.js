@@ -368,7 +368,7 @@ export default function CropPage() {
                             data-testid={`buy-all-btn-${blog.id}`}
                           >
                             <ShoppingCart className="w-5 h-5" />
-                            <span>सर्व खरेदी करा</span>
+                            <span>అన్నీ కొనండి</span>
                           </button>
                         )}
                       </div>
