@@ -1413,8 +1413,8 @@ export default function AdminDashboard() {
       [
         // Basic Product Information
         uuidv4(),
-        'कटाई लप भारी देरी (Sample Product)',
-        'बीज',
+        'కట్టింగ్ లాప్ భారీ డేరీ (Sample Product)',
+        'విత్తనాలు',
         'true',
         // Pricing & Stock
         '120',
