@@ -141,7 +141,7 @@ export default function BlogDetailView({ blog, cropName, back, shopData, addToCa
             <div className="flex items-center justify-between mb-4">
               <h3 className="text-xl font-bold text-gray-800 flex items-center space-x-2">
                 <Package className="w-6 h-6 text-emerald-600" />
-                <span>संबंधित उत्पादने</span>
+                <span>సంబంధిత ఉత్పత్తులు</span>
               </h3>
               {attachedProducts.length > 1 && (
                 <button
@@ -156,7 +156,7 @@ export default function BlogDetailView({ blog, cropName, back, shopData, addToCa
                   data-testid={`buy-all-products-btn-${blog.id}`}
                 >
                   <ShoppingCart className="w-5 h-5" />
-                  <span>सर्व खरेदी करा</span>
+                  <span>అన్నీ కొనండి</span>
                 </button>
               )}
             </div>
