@@ -2249,7 +2249,7 @@ export default function AdminDashboard() {
                           ...prev, 
                           specifications: { ...prev.specifications, ingredients: e.target.value }
                         }))}
-                        placeholder="उदा: NPK 19:19:19"
+                        placeholder="ఉదా: NPK 19:19:19"
                         className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-emerald-500 focus:border-transparent"
                       />
                     </div>
