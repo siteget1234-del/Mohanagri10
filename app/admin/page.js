@@ -2128,7 +2128,7 @@ export default function AdminDashboard() {
                 <div className="bg-gradient-to-br from-red-50 to-orange-50 rounded-xl shadow-sm p-4 border-2 border-red-200">
                   <div className="flex items-center space-x-2 mb-3">
                     <span className="text-2xl">🎁</span>
-                    <h3 className="text-base font-bold text-gray-800">विशेष ऑफर (Special Offer)</h3>
+                    <h3 className="text-base font-bold text-gray-800">ప్రత్యేక ఆఫర్ (Special Offer)</h3>
                   </div>
                   <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
                     <div>
