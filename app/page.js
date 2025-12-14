@@ -906,8 +906,8 @@ export default function Home() {
                           )}
                         </div>
                         <div>
-                          <p className="font-bold text-gray-800 text-sm">उपलब्ध: 1 नगवर</p>
-                          <p className="text-xs text-gray-600">किंमत ₹{selectedProduct.price}/ प्रति नग</p>
+                          <p className="font-bold text-gray-800 text-sm">అందుబాటులో: 1 యూనిట్‌కు</p>
+                          <p className="text-xs text-gray-600">ధర ₹{selectedProduct.price}/ ప్రతి యూనిట్</p>
                         </div>
                       </div>
                       {productQuantity > 1 && regularPricing.discount === 0 && (
