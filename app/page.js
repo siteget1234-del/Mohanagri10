@@ -2140,7 +2140,7 @@ export default function Home() {
               <div className="flex items-center justify-between mb-2">
                 <div className="flex items-center space-x-2">
                   <span className="text-xl">📍</span>
-                  <h3 className="font-bold text-gray-800">आपला डिलिव्हरी पत्ता</h3>
+                  <h3 className="font-bold text-gray-800">మీ డెలివరీ చిరునామా</h3>
                 </div>
                 <button
                   onClick={deliveryAddress ? handleEditAddress : () => setShowAddressDialog(true)}
@@ -2148,7 +2148,7 @@ export default function Home() {
                   data-testid="add-address-btn"
                 >
                   <Plus className="w-4 h-4" />
-                  <span>{deliveryAddress ? 'पत्ता बदला' : 'पत्ता जोडा'}</span>
+                  <span>{deliveryAddress ? 'చిరునామాను మార్చండి' : 'చిరునామాను జోడించండి'}</span>
                 </button>
               </div>
               
