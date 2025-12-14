@@ -536,10 +536,10 @@ export default function Home() {
       const pricing = item.pricing;
       if (pricing.itemsAtOfferPrice > 0 && pricing.itemsAtRegularPrice > 0) {
         message += `${index + 1}) ${item.name}:\n`;
-        message += `   - ${pricing.itemsAtOfferPrice} @ ₹${item.specialOffer.offerPricePerUnit} (ऑफर) = ₹${pricing.itemsAtOfferPrice * item.specialOffer.offerPricePerUnit}\n`;
-        message += `   - ${pricing.itemsAtRegularPrice} @ ₹${item.price} (नियमित) = ₹${pricing.itemsAtRegularPrice * item.price}\n`;
+        message += `   - ${pricing.itemsAtOfferPrice} @ ₹${item.specialOffer.offerPricePerUnit} (ఆఫర్) = ₹${pricing.itemsAtOfferPrice * item.specialOffer.offerPricePerUnit}\n`;
+        message += `   - ${pricing.itemsAtRegularPrice} @ ₹${item.price} (సాధారణ) = ₹${pricing.itemsAtRegularPrice * item.price}\n`;
       } else if (pricing.itemsAtOfferPrice > 0) {
-        message += `${index + 1}) ${item.name} - ₹${item.specialOffer.offerPricePerUnit} (ऑफर) × ${item.quantity} = ₹${pricing.total}\n`;
+        message += `${index + 1}) ${item.name} - ₹${item.specialOffer.offerPricePerUnit} (ఆఫర్) × ${item.quantity} = ₹${pricing.total}\n`;
       } else {
         message += `${index + 1}) ${item.name} - ₹${item.price} × ${item.quantity} = ₹${pricing.total}\n`;
       }
