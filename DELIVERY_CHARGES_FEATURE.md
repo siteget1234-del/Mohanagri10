@@ -104,7 +104,7 @@ Enhanced the bill breakdown section in cart drawer:
 **Features:**
 - Shows delivery charge with 📦 icon
 - Displays cart weight in kg (e.g., 2.50kg)
-- Shows "विनामूल्य" if no delivery charge
+- Shows "ఉచితం" if no delivery charge
 - Clear separation between product total and final amount
 
 ### 3. **Delivery Slabs Configuration** (Admin Panel)
