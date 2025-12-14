@@ -2267,7 +2267,7 @@ export default function AdminDashboard() {
                       />
                     </div>
                     <div>
-                      <label className="block text-sm font-semibold text-gray-700 mb-2">वापरण्याची पद्धत (Usage Method)</label>
+                      <label className="block text-sm font-semibold text-gray-700 mb-2">వినియోగ పద్ధతి (Usage Method)</label>
                       <input
                         type="text"
                         value={productForm.specifications.usageMethod}
@@ -2275,7 +2275,7 @@ export default function AdminDashboard() {
                           ...prev, 
                           specifications: { ...prev.specifications, usageMethod: e.target.value }
                         }))}
-                        placeholder="उदा: फवारणी किंवा ड्रिप"
+                        placeholder="ఉదా: స్ప్రే లేదా డ్రిప్"
                         className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-emerald-500 focus:border-transparent"
                       />
                     </div>
