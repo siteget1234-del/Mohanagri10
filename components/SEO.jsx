@@ -27,7 +27,7 @@ export default function SEO({
       {noindex && <meta name="robots" content=\"noindex, nofollow\" />}
       
       {/* Canonical URL */}
-      <link rel=\"canonical\" href={fullCanonicalUrl} />
+      <link rel="canonical" href={fullCanonicalUrl} />
       
       {/* Open Graph / Facebook */}
       <meta property=\"og:type\" content={ogType} />
