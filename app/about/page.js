@@ -194,7 +194,7 @@ export default function AboutUs() {
               <div className="mb-8">
                 <h2 className="text-2xl font-bold text-gray-800 mb-6 flex items-center">
                   <Award className="w-7 h-7 text-[#177B3B] mr-2" />
-                  आम्हाला का निवडावे?
+                  మమ్మల్ని ఎందుకు ఎంచుకోవాలి?
                 </h2>
 
                 <div className="space-y-4">
