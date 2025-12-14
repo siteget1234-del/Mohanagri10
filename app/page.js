@@ -65,7 +65,7 @@ export default function Home() {
     name: '', 
     addressLine: '', 
     cityVillage: '', 
-    state: 'महाराष्ट्र', 
+    state: 'आंध्र प्रदेश', 
     pincode: '' 
   });
   
